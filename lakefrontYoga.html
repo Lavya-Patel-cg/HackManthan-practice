@@ -4,163 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Acoustic Unplugged Under the Stars - EVENTORA</title>
+    <title>Lakefront Sunrise Yoga &amp; Breathwork - EVENTORA</title>
     <link rel="stylesheet" href="styles.css">
-    <style>
-        :root {
-            --color-bg: #f6f4f8;
-            --color-surface: #ffffff;
-            --color-tint: #f8f6fc;
-            --color-highlight: #f1effb;
-            --color-primary: #29265b;
-            --color-secondary: #6b4ce6;
-            --color-accent: #ff6f50;
-            --color-accent-hover: #f05b3b;
-            --color-text: #29265b;
-            --color-text-secondary: #4f4b66;
-            --color-text-muted: #7b7594;
-            --color-border: #e8e5f0;
-        }
-
-        *,
-        *::before,
-        *::after {
-            box-sizing: border-box;
-        }
-
-        html,
-        body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            min-height: 100vh;
-            overflow-x: hidden;
-            background-color: var(--color-bg);
-            color: var(--color-text);
-        }
-
-        .header-inner,
-        .page-container,
-        .footer-inner {
-            width: 100%;
-            max-width: 100%;
-            margin: 0;
-        }
-
-        .header-inner {
-            padding: 10px clamp(8px, 1.5vw, 16px);
-            gap: 12px;
-        }
-
-        .page-container {
-            padding: 12px clamp(8px, 1.5vw, 16px) 24px;
-        }
-
-        .site-footer {
-            padding: 24px clamp(8px, 1.5vw, 16px) 16px;
-        }
-
-        .top-bar {
-            margin-bottom: 12px;
-            gap: 8px;
-        }
-
-        .event-hero {
-            margin-bottom: 16px;
-        }
-
-        .banner-wrapper {
-            height: clamp(200px, 32vw, 360px);
-        }
-
-        .hero-content {
-            padding: clamp(14px, 2vw, 20px);
-        }
-
-        .event-title {
-            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
-            margin-bottom: 12px;
-        }
-
-        .hero-meta-grid,
-        .hero-meta {
-            display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 12px;
-            align-items: center;
-            padding-top: 12px;
-            border-top: 1px solid var(--color-border);
-        }
-
-        .hero-meta-grid {
-            grid-template-columns: 1fr 1.2fr auto;
-        }
-
-        .meta-details {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
-        .details-layout {
-            gap: 16px;
-            margin-bottom: 24px;
-        }
-
-        .left-column,
-        .right-column {
-            gap: 14px;
-        }
-
-        .info-card,
-        .confirmation-box {
-            padding: clamp(14px, 2vw, 18px);
-        }
-
-        .booking-card-header {
-            padding: 14px 16px;
-        }
-
-        .booking-card-body {
-            padding: 14px 16px 16px;
-        }
-
-        .related-grid {
-            gap: 14px;
-        }
-
-        .footer-grid {
-            gap: 18px;
-            padding-bottom: 20px;
-        }
-
-        img,
-        table,
-        iframe,
-        video {
-            max-width: 100%;
-        }
-
-        @media (max-width: 900px) {
-            .hero-meta-grid,
-            .hero-meta,
-            .details-layout {
-                grid-template-columns: 1fr;
-            }
-
-            .related-grid,
-            .footer-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 600px) {
-            .related-grid,
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 
 <body>
@@ -174,11 +19,11 @@
             </a>
             <nav class="main-nav">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="index.html#events" class="nav-link active">Explore Events</a>
+                <a href="index.html#featured-events" class="nav-link active">Explore Events</a>
                 <a href="index.html#categories" class="nav-link">Categories</a>
                 <a href="index.html#about" class="nav-link">About Us</a>
             </nav>
-            <a href="index.html#login" class="login-btn">Login / Sign Up</a>
+            <a href="index.html#create-event-banner" class="login-btn">Login / Sign Up</a>
         </div>
     </header>
 
@@ -188,7 +33,13 @@
         <div class="top-bar">
             <a href="index.html" class="back-btn">&larr; Back to Events</a>
             <div class="top-actions">
-                <button type="button" class="action-btn">&#9825; Add to Favourites</button>
+                <label class="fav-action" for="fav-yoga">
+                    <input type="checkbox" id="fav-yoga" class="fav-check">
+                    <span class="action-btn fav-pill">
+                        <span class="fav-off">&#9825; Add to Favourites</span>
+                        <span class="fav-on">&#9829; Saved to Favourites</span>
+                    </span>
+                </label>
                 <a href="#share-section" class="action-btn">Share Event</a>
             </div>
         </div>
@@ -196,26 +47,26 @@
         <!-- Event Banner and Main Header -->
         <section class="event-hero">
             <div class="banner-wrapper">
-                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg/960px-Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg"
-                    alt="Acoustic music performance under warm evening lights" class="event-banner-img">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/160123-N-MC656-042_%2824280962379%29.jpg/960px-160123-N-MC656-042_%2824280962379%29.jpg"
+                    alt="Outdoor community yoga and wellness session at sunrise" class="event-banner-img">
                 <div class="banner-overlay-badge">
-                    <span class="category-badge">Concerts</span>
+                    <span class="category-badge">Sports</span>
                 </div>
             </div>
             <div class="hero-content">
-                <h1 class="event-title">Acoustic Unplugged Under the Stars</h1>
+                <h1 class="event-title">Lakefront Sunrise Yoga &amp; Breathwork</h1>
                 <div class="hero-meta-grid">
                     <div class="meta-pill-box">
                         <span class="meta-pill-label">Date &amp; Time</span>
-                        <p class="meta-date">&#128197; Sat, Dec 12 &bull; 8:00 PM</p>
+                        <p class="meta-date">&#128197; Sat, Dec 26 &bull; 6:30 AM</p>
                     </div>
                     <div class="meta-pill-box">
                         <span class="meta-pill-label">Venue</span>
-                        <p class="meta-location">&#128205; Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
+                        <p class="meta-location">&#128205; Kankaria Lakefront Lawn, Maninagar, Ahmedabad</p>
                     </div>
                     <div class="price-box">
                         <span class="price-label">Ticket Price</span>
-                        <span class="price-paid">&#8377;599</span>
+                        <span class="price-paid">&#8377;199</span>
                     </div>
                 </div>
             </div>
@@ -224,42 +75,40 @@
         <!-- Main Two-Column Content -->
         <main class="details-layout">
 
-            <!-- Left Column: About, Highlights, Venue, Organiser -->
             <div class="left-column">
                 <section class="info-card">
                     <h2 class="section-heading">About the Event</h2>
                     <p class="description-text">
-                        Settle into the open-air stone steps of Natrani Amphitheatre for an intimate evening of live
-                        acoustic music, soulful indie vocals, and warm stage lighting under the December night sky.
+                        Greet the winter morning beside Kankaria Lake with a rejuvenating 75-minute guided sunrise yoga
+                        flow, mindful pranayama breathwork, and gentle meditation on the open green lawn.
                     </p>
                     <p class="description-text">
-                        Featuring a curated lineup of indie singer-songwriters and percussionists performing
-                        stripped-back originals and classic folk-fusion melodies, this concert is built for listeners
-                        who love pure, unplugged live music.
+                        Designed for both beginners and regular practitioners, this community wellness gathering blends
+                        energizing postures with calming lakeside stillness followed by warm herbal tea.
                     </p>
                 </section>
 
                 <section class="info-card">
                     <h2 class="section-heading">Event Highlights</h2>
                     <ul class="highlights-list">
-                        <li>2.5 hours of live unplugged performances by 3 featured indie acts.</li>
-                        <li>Open-air riverside amphitheatre seating with natural acoustics.</li>
-                        <li>Warm fairy-light stage setup and cosy winter evening ambience.</li>
-                        <li>Artisanal coffee and snack counter available at the courtyard.</li>
-                        <li>Doors open at 7:15 PM for early seating selection.</li>
+                        <li>60-minute beginner-friendly Hatha &amp; Vinyasa sunrise flow.</li>
+                        <li>15-minute guided pranayama and lakeside mindfulness session.</li>
+                        <li>Complimentary warm tulsi-ginger herbal tea after the session.</li>
+                        <li>Certified wellness instructors and calm acoustic ambient music.</li>
+                        <li>Yoga mats available on rent at the check-in desk (bring your own or reserve).</li>
                     </ul>
                 </section>
 
                 <section class="info-card">
                     <h2 class="section-heading">Venue &amp; Location</h2>
                     <div class="venue-box">
-                        <p class="detail-row"><strong>Venue:</strong> Natrani Amphitheatre</p>
-                        <p class="detail-row"><strong>Complete Address:</strong> Darpana Academy Campus, Near Usmanpura
-                            Garden, Ashram Road, Usmanpura, Ahmedabad, Gujarat 380013</p>
-                        <p class="detail-row"><strong>Show Time:</strong> Sat, Dec 12 &bull; 8:00 PM - 10:30 PM (Gates open
-                            7:15 PM)</p>
+                        <p class="detail-row"><strong>Venue:</strong> Kankaria Lakefront Lawn</p>
+                        <p class="detail-row"><strong>Complete Address:</strong> Gate No. 3 Lawn, Kankaria Lakefront,
+                            Maninagar, Ahmedabad, Gujarat 380008</p>
+                        <p class="detail-row"><strong>Session Time:</strong> Sat, Dec 26 &bull; 6:30 AM - 8:00 AM
+                            (Check-in starts 6:05 AM)</p>
                     </div>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Natrani+Amphitheatre+Usmanpura+Ahmedabad"
+                    <a href="https://www.google.com/maps/search/?api=1&query=Kankaria+Lakefront+Maninagar+Ahmedabad"
                         target="_blank" rel="noopener noreferrer" class="map-btn">
                         Open in Google Maps &rarr;
                     </a>
@@ -268,15 +117,15 @@
                 <section class="info-card">
                     <h2 class="section-heading">Organiser &amp; Contact Information</h2>
                     <div class="organiser-card-row">
-                        <div class="organiser-avatar">NI</div>
+                        <div class="organiser-avatar">PY</div>
                         <div>
-                            <p class="organiser-name">Natrani Indie Stage</p>
+                            <p class="organiser-name">Prana Collective Ahmedabad</p>
                             <p class="organiser-role">Verified EVENTORA Organiser</p>
                         </div>
                     </div>
-                    <p class="detail-row"><strong>Email:</strong> tickets@natranistage.in</p>
-                    <p class="detail-row"><strong>Phone:</strong> +91 79 2755 8890</p>
-                    <p class="detail-row"><strong>Box Office Hours:</strong> 11:00 AM - 8:00 PM</p>
+                    <p class="detail-row"><strong>Email:</strong> mornings@pranacollective.in</p>
+                    <p class="detail-row"><strong>Phone:</strong> +91 79 2546 7710</p>
+                    <p class="detail-row"><strong>Support Hours:</strong> 6:00 AM - 6:00 PM</p>
                 </section>
             </div>
 
@@ -285,28 +134,28 @@
                 <section class="booking-card">
                     <div class="booking-card-header">
                         <h2>Book Your Tickets</h2>
-                        <span class="availability-tag">26 amphitheatre seats remaining</span>
+                        <span class="availability-tag">32 lawn spots remaining</span>
                     </div>
 
                     <div class="booking-card-body">
-                        <form action="#booking-confirmation" method="get">
+                        <form action="booking-confirmation.html" method="get">
+                            <input type="hidden" name="event" value="Lakefront Sunrise Yoga &amp; Breathwork">
                             <div class="form-group">
                                 <label for="ticket-type">Ticket Type</label>
                                 <select id="ticket-type" name="ticket_type">
-                                    <option value="standard">Amphitheatre General Seat - &#8377;599</option>
-                                    <option value="front">Front Row Cushion Seat - &#8377;899</option>
-                                    <option value="couple">Couple Acoustic Pass (2 Seats) - &#8377;1,099</option>
+                                    <option value="standard">Morning Yoga Pass (BYO Mat) - &#8377;199</option>
+                                    <option value="mat">Yoga Pass + Rental Mat - &#8377;299</option>
+                                    <option value="duo">Sunrise Buddy Pass (2 Guests) - &#8377;349</option>
                                 </select>
                             </div>
 
                             <div class="form-group">
                                 <label for="ticket-qty">Number of Tickets</label>
                                 <select id="ticket-qty" name="ticket_qty">
-                                    <option value="1">1 Ticket (&#8377;599)</option>
-                                    <option value="2">2 Tickets (&#8377;1,198)</option>
-                                    <option value="3">3 Tickets (&#8377;1,797)</option>
-                                    <option value="4">4 Tickets (&#8377;2,396)</option>
-                                    <option value="5">5 Tickets (&#8377;2,995)</option>
+                                    <option value="1">1 Ticket (&#8377;199)</option>
+                                    <option value="2">2 Tickets (&#8377;398)</option>
+                                    <option value="3">3 Tickets (&#8377;597)</option>
+                                    <option value="4">4 Tickets (&#8377;796)</option>
                                 </select>
                             </div>
 
@@ -328,8 +177,8 @@
 
                             <div class="summary-box">
                                 <div class="summary-line">
-                                    <span>General Seat (1 &times; &#8377;599)</span>
-                                    <span>&#8377;599</span>
+                                    <span>Morning Yoga Pass (1 &times; &#8377;199)</span>
+                                    <span>&#8377;199</span>
                                 </div>
                                 <div class="summary-line">
                                     <span>Booking Fee</span>
@@ -337,10 +186,10 @@
                                 </div>
                                 <div class="summary-total">
                                     <span>Total Amount</span>
-                                    <span>&#8377;599</span>
+                                    <span>&#8377;199</span>
                                 </div>
-                                <p class="summary-note">Note: Live total calculation when changing seat type or quantity
-                                    requires JavaScript.</p>
+                                <p class="summary-note">Final ticket pass &amp; booking reference will be generated on
+                                    the confirmation page.</p>
                             </div>
 
                             <button type="submit" class="btn-primary">Book Your Tickets</button>
@@ -357,24 +206,35 @@
                 <section id="booking-confirmation" class="confirmation-box">
                     <span class="confirmation-badge">Ticket Summary</span>
                     <h3>Booking Confirmation Preview</h3>
-                    <p><strong>Event:</strong> Acoustic Unplugged Under the Stars</p>
-                    <p><strong>Date &amp; Time:</strong> Sat, Dec 12 &bull; 8:00 PM</p>
-                    <p><strong>Location:</strong> Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
-                    <p><strong>Ticket Price:</strong> &#8377;599 per seat</p>
-                    <p class="summary-note">Complete the form above and click "Book Your Tickets" to preview
-                        confirmation. Online payment requires backend integration.</p>
+                    <p><strong>Event:</strong> Lakefront Sunrise Yoga &amp; Breathwork</p>
+                    <p><strong>Date &amp; Time:</strong> Sat, Dec 26 &bull; 6:30 AM</p>
+                    <p><strong>Location:</strong> Kankaria Lakefront Lawn, Maninagar, Ahmedabad</p>
+                    <p><strong>Ticket Price:</strong> &#8377;199 per person</p>
+                    <p class="summary-note">Fill in your details above and click "Book Your Tickets" to generate your
+                        instant E-Ticket pass.</p>
                 </section>
 
                 <!-- Share Event -->
                 <section id="share-section" class="info-card">
                     <h2 class="section-heading">Share This Event</h2>
-                    <p class="description-text">Invite someone who loves live acoustic evenings.</p>
+                    <p class="description-text">Invite a friend for a refreshing sunrise wellness morning.</p>
+                    <input type="checkbox" id="copy-yoga" class="copy-check">
                     <div class="share-links">
-                        <a href="mailto:?subject=Acoustic%20Unplugged%20Under%20the%20Stars&body=Let%27s%20go%20to%20Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
+                        <a href="mailto:?subject=Lakefront%20Sunrise%20Yoga%20%26%20Breathwork&body=Join%20me%20at%20Kankaria%20Lakefront%20Lawn%20on%20Dec%2026%20at%206%3A30%20AM!"
                             class="share-pill">Email</a>
-                        <a href="https://wa.me/?text=Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
+                        <a href="https://wa.me/?text=Lakefront%20Sunrise%20Yoga%20%26%20Breathwork%20at%20Kankaria%20Lakefront%20on%20Dec%2026!"
                             target="_blank" rel="noopener noreferrer" class="share-pill">WhatsApp</a>
-                        <button type="button" class="share-pill">Copy Link</button>
+                        <label for="copy-yoga" class="copy-toggle-label">
+                            <span class="share-pill copy-pill">
+                                <span class="copy-off">Copy Link</span>
+                                <span class="copy-on">Link Ready &#10003;</span>
+                            </span>
+                        </label>
+                    </div>
+                    <div class="copy-box">
+                        <input type="text" class="copy-url-input" readonly
+                            value="https://eventora.in/events/lakefrontYoga.html" aria-label="Event share link">
+                        <span class="copy-hint">Select &amp; press Ctrl+C to copy this event link</span>
                     </div>
                 </section>
             </aside>
@@ -388,32 +248,16 @@
 
                 <article class="event-card">
                     <div class="card-image-box">
-                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg/960px-Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg"
-                            alt="Evening market and local street food stalls">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Group_of_runners_at_the_Vienna_City_Marathon_2026-01.jpg/960px-Group_of_runners_at_the_Vienna_City_Marathon_2026-01.jpg"
+                            alt="Runners participating in Riverfront Sunrise 10K Run">
                     </div>
                     <div class="card-body">
-                        <p class="card-date">&#128197; Sun, Dec 20 &bull; 3:00 PM</p>
-                        <h3 class="card-title">Weekend Vinyl, Thrift &amp; Craft Bazaar</h3>
-                        <p class="card-location">&#128205; CEPT University Courtyard, Navrangpura, Ahmedabad</p>
+                        <p class="card-date">&#128197; Sun, Dec 13 &bull; 5:45 AM</p>
+                        <h3 class="card-title">Riverfront Sunrise 10K Community Run</h3>
+                        <p class="card-location">&#128205; Atal Bridge Plaza, Sabarmati Riverfront, Ahmedabad</p>
                         <div class="card-footer">
-                            <span class="card-price-free">Free</span>
-                            <a href="event-weekend-bazaar.html" class="view-details-btn">View Details</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="event-card">
-                    <div class="card-image-box">
-                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Melaka_Art_Gallery_-_Exhibition_Hall.jpg/960px-Melaka_Art_Gallery_-_Exhibition_Hall.jpg"
-                            alt="Modern Textile & Design Retrospective art gallery hall">
-                    </div>
-                    <div class="card-body">
-                        <p class="card-date">&#128197; Today &bull; 10:30 AM - 6:30 PM</p>
-                        <h3 class="card-title">Modern Textile &amp; Design Retrospective</h3>
-                        <p class="card-location">&#128205; Amdavad ni Gufa, University Area, Ahmedabad</p>
-                        <div class="card-footer">
-                            <span class="card-price-free">Free</span>
-                            <a href="event-modern-textile.html" class="view-details-btn">View Details</a>
+                            <span class="card-price-paid">&#8377;350</span>
+                            <a href="riverfront.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -429,7 +273,23 @@
                         <p class="card-location">&#128205; Sidi Saiyyed Mosque Gate, Lal Darwaza, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-paid">&#8377;450</span>
-                            <a href="event-old-city-walk.html" class="view-details-btn">View Details</a>
+                            <a href="oldcity.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg/960px-Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg"
+                            alt="Acoustic music performance under warm evening lights">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Sat, Dec 12 &bull; 8:00 PM</p>
+                        <h3 class="card-title">Acoustic Unplugged Under the Stars</h3>
+                        <p class="card-location">&#128205; Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-paid">&#8377;599</span>
+                            <a href="acousticUnplugged.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -458,9 +318,9 @@
                     <h4>Quick Links</h4>
                     <div class="footer-links">
                         <a href="index.html">Home</a>
-                        <a href="index.html#events">Explore Events</a>
+                        <a href="index.html#featured-events">Explore Events</a>
                         <a href="index.html#categories">Categories</a>
-                        <a href="index.html#upcoming">Upcoming Schedule</a>
+                        <a href="index.html#upcoming-events">Upcoming Schedule</a>
                         <a href="index.html#create-event-banner">Create Your Event</a>
                     </div>
                 </div>
@@ -468,11 +328,11 @@
                 <div class="footer-col">
                     <h4>Event Categories</h4>
                     <div class="footer-links">
-                        <a href="event-acoustic-unplugged.html">Concerts</a>
-                        <a href="event-weekend-bazaar.html">Markets &amp; Flea Markets</a>
-                        <a href="event-modern-textile.html">Art &amp; Exhibitions</a>
-                        <a href="event-riverfront-run.html">Sports</a>
-                        <a href="event-old-city-walk.html">Cultural Events</a>
+                        <a href="acousticUnplugged.html">Concerts</a>
+                        <a href="weekendBazaar.html">Markets &amp; Flea Markets</a>
+                        <a href="textile.html">Art &amp; Exhibitions</a>
+                        <a href="riverfront.html">Sports</a>
+                        <a href="oldcity.html">Cultural Events</a>
                     </div>
                 </div>
 
@@ -489,9 +349,9 @@
             <div class="footer-bottom">
                 <p>&copy; 2026 EVENTORA. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                    <a href="#">Organizer Support</a>
+                    <a href="index.html#about">Privacy Policy</a>
+                    <a href="index.html#about">Terms of Service</a>
+                    <a href="index.html#create-event-banner">Organizer Support</a>
                 </div>
             </div>
         </div>

@@ -243,6 +243,21 @@ ul {
     border-top: 1px solid #ece9f2;
 }
 
+.hero-meta {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #ece9f2;
+}
+
+.meta-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
 .meta-pill-box {
     background-color: #f8f6fc;
     border: 1px solid #ebe7f5;
@@ -899,5 +914,361 @@ ul {
 
     .footer-grid {
         grid-template-columns: 1fr;
+    }
+
+    .pass-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Pure CSS Interactive Toggles (Favourites, Copy Link, Share Highlight) */
+.fav-action,
+.copy-toggle-label {
+    display: inline-block;
+}
+
+.fav-check,
+.copy-check,
+.modal-check,
+.cancel-check {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fav-pill .fav-on,
+.copy-toggle-label .copy-on {
+    display: none;
+}
+
+.fav-check:checked + .fav-pill {
+    background-color: #ffece5;
+    border-color: #ff6f50;
+    color: #e05a3b;
+}
+
+.fav-check:checked + .fav-pill .fav-off {
+    display: none;
+}
+
+.fav-check:checked + .fav-pill .fav-on {
+    display: inline;
+}
+
+.copy-box {
+    display: none;
+    margin-top: 12px;
+    padding: 10px 12px;
+    background-color: #f8f6fc;
+    border: 1px solid #dcd7ea;
+    border-radius: 12px;
+}
+
+.copy-check:checked ~ .share-links .copy-toggle-label .copy-pill {
+    background-color: #6b4ce6;
+    border-color: #6b4ce6;
+    color: #ffffff;
+}
+
+.copy-check:checked ~ .share-links .copy-toggle-label .copy-off {
+    display: none;
+}
+
+.copy-check:checked ~ .share-links .copy-toggle-label .copy-on {
+    display: inline;
+}
+
+.copy-check:checked ~ .copy-box {
+    display: block;
+}
+
+.copy-url-input {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 13px;
+    font-family: inherit;
+    color: #29265b;
+    background: #ffffff;
+    border: 1px solid #dcd7ea;
+    border-radius: 8px;
+    margin-bottom: 6px;
+}
+
+.copy-hint {
+    font-size: 12px;
+    color: #6b4ce6;
+    font-weight: 600;
+}
+
+#share-section:target {
+    border-color: #6b4ce6;
+    box-shadow: 0 0 0 3px rgba(107, 76, 230, 0.14);
+}
+
+/* Booking Confirmation & E-Ticket Pass Page */
+.steps-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.step-item {
+    flex: 1;
+    min-width: 180px;
+    background: #ffffff;
+    border: 1px solid #e8e5f0;
+    border-radius: 12px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4f4b66;
+}
+
+.step-item.done {
+    border-color: #d6cef5;
+    background: #f8f6fc;
+    color: #29265b;
+}
+
+.step-item.current {
+    border-color: #6b4ce6;
+    background: #f1effb;
+    color: #29265b;
+}
+
+.step-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #6b4ce6;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.step-item.current .step-num {
+    background: #ff6f50;
+}
+
+.pass-card {
+    background: #ffffff;
+    border: 1px solid #e8e5f0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(41, 38, 91, 0.06);
+    margin-bottom: 28px;
+}
+
+.pass-banner {
+    background: linear-gradient(135deg, #2d2863, #6b4ce6);
+    color: #ffffff;
+    padding: 26px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.pass-status-pill {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.pass-banner h1 {
+    font-size: 26px;
+    line-height: 1.25;
+    margin-bottom: 4px;
+}
+
+.pass-banner p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.pass-ref-box {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
+    padding: 12px 18px;
+    text-align: right;
+}
+
+.pass-ref-label {
+    display: block;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    opacity: 0.85;
+}
+
+.pass-ref-code {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.pass-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 24px;
+    padding: 28px;
+}
+
+.pass-info-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 22px;
+}
+
+.pass-info-tile {
+    background: #f8f6fc;
+    border: 1px solid #e8e5f0;
+    border-radius: 12px;
+    padding: 12px 14px;
+}
+
+.pass-info-tile span {
+    display: block;
+    font-size: 12px;
+    color: #7b7594;
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.pass-info-tile strong {
+    font-size: 14px;
+    color: #29265b;
+}
+
+.pass-qr-panel {
+    background: #f8f6fc;
+    border: 2px dashed #b9adeb;
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-graphic {
+    width: 132px;
+    height: 132px;
+    background:
+        linear-gradient(90deg, #29265b 14px, transparent 14px) 0 0 / 26px 26px,
+        linear-gradient(#29265b 14px, transparent 14px) 0 0 / 26px 26px,
+        repeating-conic-gradient(#29265b 0% 25%, #ffffff 0% 50%) 0 0 / 22px 22px;
+    border: 8px solid #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(41, 38, 91, 0.12);
+    margin-bottom: 12px;
+}
+
+.pass-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.pass-actions-row .btn-primary {
+    width: auto;
+    margin-bottom: 0;
+    display: inline-block;
+}
+
+.pass-actions-row .btn-secondary {
+    flex: initial;
+}
+
+/* Cancel Booking Pure CSS Flow */
+.cancelled-banner,
+.cancel-confirm-box {
+    display: none;
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.cancel-confirm-box {
+    background: #fff5f2;
+    border: 1px solid #ffd2c7;
+}
+
+.cancelled-banner {
+    background: #fff1ed;
+    border: 2px dashed #ff6f50;
+    color: #29265b;
+}
+
+.cancel-check:checked ~ .pass-card .pass-banner {
+    background: linear-gradient(135deg, #524f68, #7b7594);
+}
+
+.cancel-check:checked ~ .pass-card .active-pass-only {
+    display: none;
+}
+
+.cancel-check:checked ~ .pass-card .cancelled-banner {
+    display: block;
+}
+
+/* Pure CSS Ticket Pass Modal */
+.ticket-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 38, 91, 0.6);
+    z-index: 200;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-check:checked ~ .ticket-modal {
+    display: flex;
+}
+
+.ticket-modal-box {
+    background: #ffffff;
+    border-radius: 18px;
+    max-width: 460px;
+    width: 100%;
+    padding: 26px;
+    border: 2px dashed #6b4ce6;
+    box-shadow: 0 20px 44px rgba(20, 18, 50, 0.28);
+}
+
+@media (max-width: 720px) {
+    .pass-grid,
+    .pass-info-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    .site-header,
+    .site-footer,
+    .steps-bar,
+    .pass-actions-row,
+    .related-section {
+        display: none !important;
     }
 }

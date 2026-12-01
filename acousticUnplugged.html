@@ -10,7 +10,7 @@
 
 <body>
 
-    <!-- EVENTORA Header Navbar -->
+        <!-- EVENTORA Header Navbar -->
     <header class="site-header">
         <div class="header-inner">
             <a href="index.html" class="brand-logo">
@@ -19,11 +19,11 @@
             </a>
             <nav class="main-nav">
                 <a href="index.html" class="nav-link">Home</a>
-                <a href="index.html#events" class="nav-link active">Explore Events</a>
+                <a href="index.html#featured-events" class="nav-link active">Explore Events</a>
                 <a href="index.html#categories" class="nav-link">Categories</a>
                 <a href="index.html#about" class="nav-link">About Us</a>
             </nav>
-            <a href="index.html#login" class="login-btn">Login / Sign Up</a>
+            <a href="index.html#create-event-banner" class="login-btn">Login / Sign Up</a>
         </div>
     </header>
 
@@ -33,7 +33,13 @@
         <div class="top-bar">
             <a href="index.html" class="back-btn">&larr; Back to Events</a>
             <div class="top-actions">
-                <button type="button" class="action-btn">&#9825; Add to Favourites</button>
+                <label class="fav-action" for="fav-acoustic">
+                    <input type="checkbox" id="fav-acoustic" class="fav-check">
+                    <span class="action-btn fav-pill">
+                        <span class="fav-off">&#9825; Add to Favourites</span>
+                        <span class="fav-on">&#9829; Saved to Favourites</span>
+                    </span>
+                </label>
                 <a href="#share-section" class="action-btn">Share Event</a>
             </div>
         </div>
@@ -134,7 +140,8 @@
                     </div>
 
                     <div class="booking-card-body">
-                        <form action="#booking-confirmation" method="get">
+                        <form action="booking-confirmation.html" method="get">
+                            <input type="hidden" name="event" value="Acoustic Unplugged Under the Stars">
                             <div class="form-group">
                                 <label for="ticket-type">Ticket Type</label>
                                 <select id="ticket-type" name="ticket_type">
@@ -184,8 +191,7 @@
                                     <span>Total Amount</span>
                                     <span>&#8377;599</span>
                                 </div>
-                                <p class="summary-note">Note: Live total calculation when changing seat type or quantity
-                                    requires JavaScript.</p>
+                                <p class="summary-note">Final ticket pass &amp; booking reference will be generated on the confirmation page.</p>
                             </div>
 
                             <button type="submit" class="btn-primary">Book Your Tickets</button>
@@ -206,20 +212,28 @@
                     <p><strong>Date &amp; Time:</strong> Sat, Dec 12 &bull; 8:00 PM</p>
                     <p><strong>Location:</strong> Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
                     <p><strong>Ticket Price:</strong> &#8377;599 per seat</p>
-                    <p class="summary-note">Complete the form above and click "Book Your Tickets" to preview
-                        confirmation. Online payment requires backend integration.</p>
+                    <p class="summary-note">Fill in your details above and click "Book Your Tickets" to generate your instant E-Ticket pass.</p>
                 </section>
 
                 <!-- Share Event -->
                 <section id="share-section" class="info-card">
                     <h2 class="section-heading">Share This Event</h2>
                     <p class="description-text">Invite someone who loves live acoustic evenings.</p>
+                    <input type="checkbox" id="copy-acoustic" class="copy-check">
                     <div class="share-links">
                         <a href="mailto:?subject=Acoustic%20Unplugged%20Under%20the%20Stars&body=Let%27s%20go%20to%20Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
                             class="share-pill">Email</a>
                         <a href="https://wa.me/?text=Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
                             target="_blank" rel="noopener noreferrer" class="share-pill">WhatsApp</a>
-                        <button type="button" class="share-pill">Copy Link</button>
+                        <label for="copy-acoustic" class="copy-toggle-label">
+                            <span class="share-pill copy-pill">
+                                <span class="copy-off">Copy Link</span>
+                                <span class="copy-on">Link Ready &#10003;</span>
+                            </span>
+                        </label>
+                        <div class="copy-box">
+                        <input type="text" class="copy-url-input" readonly value="https://eventora.in/events/acousticUnplugged.html" aria-label="Event share link">
+                        <span class="copy-hint">Select &amp; press Ctrl+C to copy this event link</span>
                     </div>
                 </section>
             </aside>
@@ -242,7 +256,7 @@
                         <p class="card-location">&#128205; CEPT University Courtyard, Navrangpura, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-free">Free</span>
-                            <a href="event-weekend-bazaar.html" class="view-details-btn">View Details</a>
+                            <a href="weekendBazaar.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -258,7 +272,7 @@
                         <p class="card-location">&#128205; Amdavad ni Gufa, University Area, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-free">Free</span>
-                            <a href="event-modern-textile.html" class="view-details-btn">View Details</a>
+                            <a href="textile.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -274,7 +288,7 @@
                         <p class="card-location">&#128205; Sidi Saiyyed Mosque Gate, Lal Darwaza, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-paid">&#8377;450</span>
-                            <a href="event-old-city-walk.html" class="view-details-btn">View Details</a>
+                            <a href="oldcity.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -284,7 +298,7 @@
 
     </div>
 
-    <!-- EVENTORA Footer -->
+        <!-- EVENTORA Footer -->
     <footer class="site-footer">
         <div class="footer-inner">
             <div class="footer-grid">
@@ -303,9 +317,9 @@
                     <h4>Quick Links</h4>
                     <div class="footer-links">
                         <a href="index.html">Home</a>
-                        <a href="index.html#events">Explore Events</a>
+                        <a href="index.html#featured-events">Explore Events</a>
                         <a href="index.html#categories">Categories</a>
-                        <a href="index.html#upcoming">Upcoming Schedule</a>
+                        <a href="index.html#upcoming-events">Upcoming Schedule</a>
                         <a href="index.html#create-event-banner">Create Your Event</a>
                     </div>
                 </div>
@@ -313,11 +327,11 @@
                 <div class="footer-col">
                     <h4>Event Categories</h4>
                     <div class="footer-links">
-                        <a href="event-acoustic-unplugged.html">Concerts</a>
-                        <a href="event-weekend-bazaar.html">Markets &amp; Flea Markets</a>
-                        <a href="event-modern-textile.html">Art &amp; Exhibitions</a>
-                        <a href="event-riverfront-run.html">Sports</a>
-                        <a href="event-old-city-walk.html">Cultural Events</a>
+                        <a href="acousticUnplugged.html">Concerts</a>
+                        <a href="weekendBazaar.html">Markets &amp; Flea Markets</a>
+                        <a href="textile.html">Art &amp; Exhibitions</a>
+                        <a href="riverfront.html">Sports</a>
+                        <a href="oldcity.html">Cultural Events</a>
                     </div>
                 </div>
 
@@ -334,9 +348,9 @@
             <div class="footer-bottom">
                 <p>&copy; 2026 EVENTORA. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
-                    <a href="#">Organizer Support</a>
+                    <a href="index.html#about">Privacy Policy</a>
+                    <a href="index.html#about">Terms of Service</a>
+                    <a href="index.html#create-event-banner">Organizer Support</a>
                 </div>
             </div>
         </div>

@@ -6,164 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Old City Pols Heritage &amp; Food Walk - Event Details</title>
     <link rel="stylesheet" href="styles.css">
-    <style>
-        :root {
-            --color-bg: #f6f4f8;
-            --color-surface: #ffffff;
-            --color-tint: #f8f6fc;
-            --color-highlight: #f1effb;
-            --color-primary: #29265b;
-            --color-secondary: #6b4ce6;
-            --color-accent: #ff6f50;
-            --color-accent-hover: #f05b3b;
-            --color-text: #29265b;
-            --color-text-secondary: #4f4b66;
-            --color-text-muted: #7b7594;
-            --color-border: #e8e5f0;
-        }
-
-        *,
-        *::before,
-        *::after {
-            box-sizing: border-box;
-        }
-
-        html,
-        body {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            min-height: 100vh;
-            overflow-x: hidden;
-            background-color: var(--color-bg);
-            color: var(--color-text);
-        }
-
-        .header-inner,
-        .page-container,
-        .footer-inner {
-            width: 100%;
-            max-width: 100%;
-            margin: 0;
-        }
-
-        .header-inner {
-            padding: 10px clamp(8px, 1.5vw, 16px);
-            gap: 12px;
-        }
-
-        .page-container {
-            padding: 12px clamp(8px, 1.5vw, 16px) 24px;
-        }
-
-        .site-footer {
-            padding: 24px clamp(8px, 1.5vw, 16px) 16px;
-        }
-
-        .top-bar {
-            margin-bottom: 12px;
-            gap: 8px;
-        }
-
-        .event-hero {
-            margin-bottom: 16px;
-        }
-
-        .banner-wrapper {
-            height: clamp(200px, 32vw, 360px);
-        }
-
-        .hero-content {
-            padding: clamp(14px, 2vw, 20px);
-        }
-
-        .event-title {
-            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
-            margin-bottom: 12px;
-        }
-
-        .hero-meta-grid,
-        .hero-meta {
-            display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 12px;
-            align-items: center;
-            padding-top: 12px;
-            border-top: 1px solid var(--color-border);
-        }
-
-        .hero-meta-grid {
-            grid-template-columns: 1fr 1.2fr auto;
-        }
-
-        .meta-details {
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
-        .details-layout {
-            gap: 16px;
-            margin-bottom: 24px;
-        }
-
-        .left-column,
-        .right-column {
-            gap: 14px;
-        }
-
-        .info-card,
-        .confirmation-box {
-            padding: clamp(14px, 2vw, 18px);
-        }
-
-        .booking-card-header {
-            padding: 14px 16px;
-        }
-
-        .booking-card-body {
-            padding: 14px 16px 16px;
-        }
-
-        .related-grid {
-            gap: 14px;
-        }
-
-        .footer-grid {
-            gap: 18px;
-            padding-bottom: 20px;
-        }
-
-        img,
-        table,
-        iframe,
-        video {
-            max-width: 100%;
-        }
-
-        @media (max-width: 900px) {
-            .hero-meta-grid,
-            .hero-meta,
-            .details-layout {
-                grid-template-columns: 1fr;
-            }
-
-            .related-grid,
-            .footer-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 600px) {
-            .related-grid,
-            .footer-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
 </head>
 
 <body>
+
+    <!-- EVENTORA Header Navbar -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-logo">
+                <span class="brand-icon">E</span>
+                <span>EVENTORA</span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#featured-events" class="nav-link active">Explore Events</a>
+                <a href="index.html#categories" class="nav-link">Categories</a>
+                <a href="index.html#about" class="nav-link">About Us</a>
+            </nav>
+            <a href="index.html#create-event-banner" class="login-btn">Login / Sign Up</a>
+        </div>
+    </header>
 
     <div class="page-container">
 
@@ -171,7 +33,13 @@
         <div class="top-bar">
             <a href="index.html" class="back-btn">&larr; Back to Events</a>
             <div class="top-actions">
-                <button type="button" class="action-btn">&#9825; Add to Favourites</button>
+                <label class="fav-action" for="fav-oldcity">
+                    <input type="checkbox" id="fav-oldcity" class="fav-check">
+                    <span class="action-btn fav-pill">
+                        <span class="fav-off">&#9825; Add to Favourites</span>
+                        <span class="fav-on">&#9829; Saved to Favourites</span>
+                    </span>
+                </label>
                 <a href="#share-section" class="action-btn">Share Event</a>
             </div>
         </div>
@@ -253,10 +121,14 @@
             <!-- Right Column: Ticket Booking, Confirmation, Share -->
             <aside class="right-column">
                 <section class="booking-card">
-                    <h2 class="section-heading">Book Your Tickets</h2>
-                    <span class="availability-tag">Only 14 spots left for tomorrow</span>
+                    <div class="booking-card-header">
+                        <h2>Book Your Tickets</h2>
+                        <span class="availability-tag">Only 14 spots left for tomorrow</span>
+                    </div>
 
-                    <form action="#booking-confirmation" method="get">
+                    <div class="booking-card-body">
+                        <form action="booking-confirmation.html" method="get">
+                            <input type="hidden" name="event" value="Old City Pols Heritage & Food Walk">
                         <div class="form-group">
                             <label for="ticket-type">Ticket Type</label>
                             <select id="ticket-type" name="ticket_type">
@@ -317,6 +189,7 @@
                             <a href="index.html" class="btn-secondary">Go Back</a>
                         </div>
                     </form>
+                    </div>
                 </section>
 
                 <!-- Booking Confirmation / Ticket Summary -->
@@ -335,12 +208,21 @@
                 <section id="share-section" class="info-card">
                     <h2 class="section-heading">Share This Event</h2>
                     <p class="description-text">Share this heritage walk with friends and family.</p>
+                    <input type="checkbox" id="copy-oldcity" class="copy-check">
                     <div class="share-links">
                         <a href="mailto:?subject=Old%20City%20Pols%20Heritage%20%26%20Food%20Walk&body=Join%20the%20Old%20City%20Pols%20Heritage%20%26%20Food%20Walk%20tomorrow%20at%207%3A30%20AM!"
                             class="share-pill">Email</a>
                         <a href="https://wa.me/?text=Join%20the%20Old%20City%20Pols%20Heritage%20%26%20Food%20Walk%20at%20Lal%20Darwaza!"
                             target="_blank" rel="noopener noreferrer" class="share-pill">WhatsApp</a>
-                        <button type="button" class="share-pill">Copy Link</button>
+                        <label for="copy-oldcity" class="copy-toggle-label">
+                            <span class="share-pill copy-pill">
+                                <span class="copy-off">Copy Link</span>
+                                <span class="copy-on">Link Ready &#10003;</span>
+                            </span>
+                        </label>
+                        <div class="copy-box">
+                        <input type="text" class="copy-url-input" readonly value="https://eventora.in/events/oldcity.html" aria-label="Event share link">
+                        <span class="copy-hint">Select &amp; press Ctrl+C to copy this event link</span>
                     </div>
                 </section>
             </aside>
@@ -363,7 +245,7 @@
                         <p class="card-location">&#128205; Amdavad ni Gufa, University Area, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-free">Free</span>
-                            <a href="event-modern-textile.html" class="view-details-btn">View Details</a>
+                            <a href="textile.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -379,7 +261,7 @@
                         <p class="card-location">&#128205; CEPT University Courtyard, Navrangpura, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-free">Free</span>
-                            <a href="event-weekend-bazaar.html" class="view-details-btn">View Details</a>
+                            <a href="weekendBazaar.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -395,7 +277,7 @@
                         <p class="card-location">&#128205; Atal Bridge Plaza, Sabarmati Riverfront, Ahmedabad</p>
                         <div class="card-footer">
                             <span class="card-price-paid">&#8377;350</span>
-                            <a href="event-riverfront-run.html" class="view-details-btn">View Details</a>
+                            <a href="riverfront.html" class="view-details-btn">View Details</a>
                         </div>
                     </div>
                 </article>
@@ -404,6 +286,65 @@
         </section>
 
     </div>
+
+
+    <!-- EVENTORA Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <span class="brand-icon">E</span>
+                        <span>EVENTORA</span>
+                    </div>
+                    <p class="footer-desc">
+                        Your city guide to live concerts, vibrant flea markets, creative workshops, art exhibitions,
+                        cultural nights, and active community gatherings.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="index.html#featured-events">Explore Events</a>
+                        <a href="index.html#categories">Categories</a>
+                        <a href="index.html#upcoming-events">Upcoming Schedule</a>
+                        <a href="index.html#create-event-banner">Create Your Event</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Event Categories</h4>
+                    <div class="footer-links">
+                        <a href="acousticUnplugged.html">Concerts</a>
+                        <a href="weekendBazaar.html">Markets &amp; Flea Markets</a>
+                        <a href="textile.html">Art &amp; Exhibitions</a>
+                        <a href="riverfront.html">Sports</a>
+                        <a href="oldcity.html">Cultural Events</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#128205;</span>402, Heritage
+                        Square, C.G. Road, Navrangpura, Ahmedabad 380009</p>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#9993;</span>hello@eventora.in</p>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#128222;</span>+91 79 4000 2480
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 EVENTORA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="index.html#about">Privacy Policy</a>
+                    <a href="index.html#about">Terms of Service</a>
+                    <a href="index.html#create-event-banner">Organizer Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
 </body>
 
