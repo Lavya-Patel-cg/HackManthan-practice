@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
 /* Base Reset and Typography */
 * {
     box-sizing: border-box;
@@ -5,11 +7,21 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
     background-color: #f6f4f8;
     color: #29265b;
     line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .brand-logo, .price-paid, .pass-ref-code {
+    font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.02em;
 }
 
 a {
@@ -1271,4 +1283,89 @@ ul {
     .related-section {
         display: none !important;
     }
+}
+
+/* Polished Event-Style Transitions & Hover Effects */
+.nav-link,
+.login-btn,
+.back-btn,
+.action-btn,
+.map-btn,
+.btn-primary,
+.btn-secondary,
+.share-pill,
+.view-details-btn,
+.info-card,
+.booking-card,
+.event-card,
+.highlights-list li,
+.pass-info-tile,
+.step-item,
+.form-group input,
+.form-group select {
+    transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-image-box {
+    overflow: hidden;
+}
+
+.card-image-box img {
+    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    border-color: #c9bff2;
+    box-shadow: 0 14px 30px rgba(41, 38, 91, 0.11);
+}
+
+.event-card:hover .card-image-box img {
+    transform: scale(1.05);
+}
+
+.info-card:hover,
+.booking-card:hover {
+    box-shadow: 0 10px 28px rgba(41, 38, 91, 0.08);
+}
+
+.highlights-list li:hover,
+.pass-info-tile:hover {
+    border-color: #cfc6f5;
+    background-color: #f4f1fc;
+    transform: translateX(3px);
+}
+
+.btn-primary:hover,
+.login-btn:hover,
+.map-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(255, 111, 80, 0.32);
+}
+
+.map-btn:hover {
+    box-shadow: 0 10px 22px rgba(107, 76, 230, 0.28);
+}
+
+.btn-secondary:hover,
+.back-btn:hover,
+.action-btn:hover,
+.share-pill:hover,
+.view-details-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(41, 38, 91, 0.08);
+}
+
+.btn-primary:active,
+.btn-secondary:active,
+.action-btn:active,
+.share-pill:active,
+.view-details-btn:active,
+.login-btn:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    box-shadow: 0 0 0 3px rgba(107, 76, 230, 0.15);
 }
