@@ -1,0 +1,903 @@
+/* Base Reset and Typography */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background-color: #f6f4f8;
+    color: #29265b;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* EVENTORA Top Header Navbar */
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8e5f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 800;
+    color: #29265b;
+    letter-spacing: 0.5px;
+}
+
+.brand-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2d2863, #6b4ce6);
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-link {
+    font-size: 15px;
+    font-weight: 500;
+    color: #4f4b66;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #6b4ce6;
+    border-bottom-color: #6b4ce6;
+    font-weight: 600;
+}
+
+.login-btn {
+    background-color: #29265b;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 25px;
+}
+
+.login-btn:hover {
+    background-color: #3a347d;
+}
+
+/* Main Page Container */
+.page-container {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 24px 20px 64px 20px;
+}
+
+/* Sub-Header Action Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.back-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #29265b;
+    border: 1px solid #e2dfe8;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    background-color: #f1effb;
+    border-color: #6b4ce6;
+    color: #6b4ce6;
+}
+
+.top-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #29265b;
+    border: 1px solid #e2dfe8;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    background-color: #fff2ee;
+    border-color: #ff6f50;
+    color: #e05336;
+}
+
+/* Event Hero Banner Card */
+.event-hero {
+    background-color: #ffffff;
+    border: 1px solid #e8e5f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 24px rgba(41, 38, 91, 0.07);
+}
+
+.banner-wrapper {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    background-color: #29265b;
+}
+
+/* Fits any image cleanly inside the banner container */
+.banner-wrapper img,
+.event-banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.banner-overlay-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    padding: 28px 32px;
+}
+
+.badge-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.category-badge {
+    display: inline-block;
+    background-color: #f1effb;
+    color: #6b4ce6;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+.tag-badge {
+    display: inline-block;
+    background-color: #ff6f50;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+.event-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #29265b;
+    margin-bottom: 20px;
+    line-height: 1.25;
+}
+
+/* Quick Meta Info Strip inside Hero */
+.hero-meta-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr auto;
+    gap: 16px;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #ece9f2;
+}
+
+.meta-pill-box {
+    background-color: #f8f6fc;
+    border: 1px solid #ebe7f5;
+    border-radius: 14px;
+    padding: 12px 16px;
+}
+
+.meta-pill-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #7b7594;
+    margin-bottom: 3px;
+}
+
+.meta-date {
+    font-size: 15px;
+    font-weight: 700;
+    color: #6b4ce6;
+}
+
+.meta-location {
+    font-size: 15px;
+    font-weight: 600;
+    color: #29265b;
+}
+
+.price-box {
+    background: linear-gradient(135deg, #2d2863, #5a44ae);
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 12px 22px;
+    text-align: center;
+    min-width: 150px;
+}
+
+.price-label {
+    display: block;
+    font-size: 12px;
+    color: #dcd6f7;
+    margin-bottom: 2px;
+}
+
+.price-paid {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.price-free {
+    display: inline-block;
+    background-color: #ff6f50;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 4px 16px;
+    border-radius: 20px;
+    margin-top: 2px;
+}
+
+/* Two-Column Details Layout */
+.details-layout {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 26px;
+    align-items: start;
+    margin-bottom: 48px;
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* White Content Cards */
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #e8e5f0;
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: 0 4px 14px rgba(41, 38, 91, 0.04);
+}
+
+.section-heading {
+    font-size: 20px;
+    font-weight: 700;
+    color: #29265b;
+    margin-bottom: 14px;
+    padding-left: 12px;
+    border-left: 4px solid #6b4ce6;
+}
+
+.description-text {
+    font-size: 15px;
+    color: #4f4b66;
+    margin-bottom: 12px;
+}
+
+.description-text:last-child {
+    margin-bottom: 0;
+}
+
+/* Highlights List */
+.highlights-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.highlights-list li {
+    font-size: 15px;
+    color: #433f59;
+    background-color: #f9f8fc;
+    border: 1px solid #eeebf6;
+    border-radius: 12px;
+    padding: 11px 14px 11px 38px;
+    position: relative;
+}
+
+.highlights-list li::before {
+    content: "✓";
+    color: #ffffff;
+    background-color: #6b4ce6;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 11px;
+    top: 12px;
+}
+
+/* Venue & Organiser Details */
+.detail-row {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #4f4b66;
+}
+
+.detail-row strong {
+    color: #29265b;
+}
+
+.venue-box {
+    background-color: #f8f6fc;
+    border: 1px solid #ebe7f5;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.map-btn {
+    display: inline-block;
+    background-color: #29265b;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 11px 22px;
+    border-radius: 25px;
+}
+
+.map-btn:hover {
+    background-color: #6b4ce6;
+}
+
+.organiser-card-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ece9f2;
+}
+
+.organiser-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2d2863, #6b4ce6);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.organiser-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: #29265b;
+}
+
+.organiser-role {
+    font-size: 13px;
+    color: #7b7594;
+}
+
+/* Ticket Booking Card with EVENTORA Gradient Header */
+.booking-card {
+    background-color: #ffffff;
+    border: 1px solid #dcd7f5;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(41, 38, 91, 0.09);
+}
+
+.booking-card-header {
+    background: linear-gradient(135deg, #2d2863, #6b4ce6);
+    color: #ffffff;
+    padding: 20px 24px;
+}
+
+.booking-card-header h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.availability-tag {
+    display: inline-block;
+    background-color: #ff6f50;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.booking-card-body {
+    padding: 22px 24px 24px 24px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #29265b;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 11px 13px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #29265b;
+    background-color: #f9f8fc;
+    border: 1px solid #dcd7ea;
+    border-radius: 10px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #6b4ce6;
+    background-color: #ffffff;
+}
+
+/* Price Summary Box */
+.summary-box {
+    background-color: #f8f6fc;
+    border: 1px solid #e6e1f4;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 18px 0;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #4f4b66;
+    margin-bottom: 8px;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 17px;
+    font-weight: 800;
+    color: #29265b;
+    padding-top: 8px;
+    border-top: 1px solid #dcd7ea;
+}
+
+.summary-note {
+    font-size: 12px;
+    color: #7b7594;
+    margin-top: 8px;
+}
+
+/* Booking Buttons (Coral Primary CTA matching Homepage Banner) */
+.btn-primary {
+    display: block;
+    width: 100%;
+    background-color: #ff6f50;
+    color: #ffffff;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-family: inherit;
+}
+
+.btn-primary:hover {
+    background-color: #f05b3b;
+}
+
+.secondary-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-secondary {
+    flex: 1;
+    background-color: #ffffff;
+    color: #4f4b66;
+    border: 1px solid #dcd7ea;
+    padding: 10px 14px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-secondary:hover {
+    background-color: #f1effb;
+    color: #29265b;
+    border-color: #6b4ce6;
+}
+
+/* Ticket-Style Confirmation Preview */
+.confirmation-box {
+    background-color: #ffffff;
+    border: 2px dashed #b9adeb;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.confirmation-badge {
+    display: inline-block;
+    background-color: #f1effb;
+    color: #6b4ce6;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.confirmation-box h3 {
+    font-size: 18px;
+    color: #29265b;
+    margin-bottom: 10px;
+}
+
+.confirmation-box p {
+    font-size: 14px;
+    color: #4f4b66;
+    margin-bottom: 6px;
+}
+
+/* Share Section */
+.share-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.share-pill {
+    display: inline-block;
+    background-color: #f8f6fc;
+    color: #29265b;
+    border: 1px solid #e2dfe8;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.share-pill:hover {
+    background-color: #f1effb;
+    border-color: #6b4ce6;
+    color: #6b4ce6;
+}
+
+/* Related Events Section */
+.related-section {
+    margin-top: 16px;
+}
+
+.related-heading {
+    font-size: 24px;
+    font-weight: 800;
+    color: #29265b;
+    margin-bottom: 20px;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.event-card {
+    background-color: #ffffff;
+    border: 1px solid #e8e5f0;
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(41, 38, 91, 0.05);
+}
+
+.event-card:hover {
+    border-color: #6b4ce6;
+    box-shadow: 0 8px 22px rgba(107, 76, 230, 0.14);
+}
+
+.card-image-box {
+    width: 100%;
+    height: 185px;
+    overflow: hidden;
+    background-color: #29265b;
+}
+
+.card-image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-date {
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b4ce6;
+    margin-bottom: 6px;
+}
+
+.card-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #29265b;
+    margin-bottom: 8px;
+    line-height: 1.35;
+}
+
+.card-location {
+    font-size: 13px;
+    color: #6e6a7c;
+    margin-bottom: 16px;
+}
+
+.card-footer {
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid #ece9f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-price-paid {
+    font-size: 17px;
+    font-weight: 800;
+    color: #29265b;
+}
+
+.card-price-free {
+    display: inline-block;
+    background-color: #ffece5;
+    color: #e05a3b;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 4px 14px;
+    border-radius: 16px;
+}
+
+.view-details-btn {
+    display: inline-block;
+    background-color: #29265b;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 22px;
+}
+
+.view-details-btn:hover {
+    background-color: #6b4ce6;
+}
+
+/* EVENTORA Dark Navy Footer */
+.site-footer {
+    background-color: #29265b;
+    color: #d6d3eb;
+    padding: 48px 20px 26px 20px;
+}
+
+.footer-inner {
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 32px;
+    padding-bottom: 34px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 19px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.footer-desc {
+    font-size: 14px;
+    color: #c2bedc;
+    line-height: 1.65;
+}
+
+.footer-col h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 14px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ff6f50;
+}
+
+.footer-contact-item {
+    font-size: 14px;
+    color: #c2bedc;
+    margin-bottom: 10px;
+}
+
+.footer-contact-icon {
+    color: #ff6f50;
+    margin-right: 6px;
+}
+
+.footer-bottom {
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: #b4afd0;
+}
+
+.footer-legal {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-legal a:hover {
+    color: #ffffff;
+}
+
+/* Responsive Design for Tablet and Mobile */
+@media (max-width: 900px) {
+    .main-nav {
+        display: none;
+    }
+
+    .hero-meta-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .related-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .banner-wrapper {
+        height: 240px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .event-title {
+        font-size: 23px;
+    }
+
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}

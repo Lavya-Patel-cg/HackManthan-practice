@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverfront Sunrise 10K Community Run - Event Details</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --color-bg: #f6f4f8;
+            --color-surface: #ffffff;
+            --color-tint: #f8f6fc;
+            --color-highlight: #f1effb;
+            --color-primary: #29265b;
+            --color-secondary: #6b4ce6;
+            --color-accent: #ff6f50;
+            --color-accent-hover: #f05b3b;
+            --color-text: #29265b;
+            --color-text-secondary: #4f4b66;
+            --color-text-muted: #7b7594;
+            --color-border: #e8e5f0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        .header-inner,
+        .page-container,
+        .footer-inner {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+        }
+
+        .header-inner {
+            padding: 10px clamp(8px, 1.5vw, 16px);
+            gap: 12px;
+        }
+
+        .page-container {
+            padding: 12px clamp(8px, 1.5vw, 16px) 24px;
+        }
+
+        .site-footer {
+            padding: 24px clamp(8px, 1.5vw, 16px) 16px;
+        }
+
+        .top-bar {
+            margin-bottom: 12px;
+            gap: 8px;
+        }
+
+        .event-hero {
+            margin-bottom: 16px;
+        }
+
+        .banner-wrapper {
+            height: clamp(200px, 32vw, 360px);
+        }
+
+        .hero-content {
+            padding: clamp(14px, 2vw, 20px);
+        }
+
+        .event-title {
+            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+            margin-bottom: 12px;
+        }
+
+        .hero-meta-grid,
+        .hero-meta {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 12px;
+            align-items: center;
+            padding-top: 12px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .hero-meta-grid {
+            grid-template-columns: 1fr 1.2fr auto;
+        }
+
+        .meta-details {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .details-layout {
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .left-column,
+        .right-column {
+            gap: 14px;
+        }
+
+        .info-card,
+        .confirmation-box {
+            padding: clamp(14px, 2vw, 18px);
+        }
+
+        .booking-card-header {
+            padding: 14px 16px;
+        }
+
+        .booking-card-body {
+            padding: 14px 16px 16px;
+        }
+
+        .related-grid {
+            gap: 14px;
+        }
+
+        .footer-grid {
+            gap: 18px;
+            padding-bottom: 20px;
+        }
+
+        img,
+        table,
+        iframe,
+        video {
+            max-width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            .hero-meta-grid,
+            .hero-meta,
+            .details-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .related-grid,
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .related-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <!-- Top Navigation Bar -->
+        <div class="top-bar">
+            <a href="index.html" class="back-btn">&larr; Back to Events</a>
+            <div class="top-actions">
+                <button type="button" class="action-btn">&#9825; Add to Favourites</button>
+                <a href="#share-section" class="action-btn">Share Event</a>
+            </div>
+        </div>
+
+        <!-- Event Banner and Main Header -->
+        <header class="event-hero">
+            <div class="banner-wrapper">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Group_of_runners_at_the_Vienna_City_Marathon_2026-01.jpg/960px-Group_of_runners_at_the_Vienna_City_Marathon_2026-01.jpg"
+                    alt="Runners participating in Riverfront Sunrise 10K Run">
+            </div>
+            <div class="hero-content">
+                <div class="badge-row">
+                    <span class="category-badge">Sports</span>
+                    <span class="tag-badge">Morning Run</span>
+                </div>
+                <h1 class="event-title">Riverfront Sunrise 10K Community Run</h1>
+                <div class="hero-meta">
+                    <div class="meta-details">
+                        <p class="meta-date">&#128197; Sun, Dec 13 &bull; 5:45 AM</p>
+                        <p class="meta-location">&#128205; Atal Bridge Plaza, Sabarmati Riverfront, Ahmedabad</p>
+                    </div>
+                    <div class="price-box">
+                        <span class="price-label">Ticket Price:</span>
+                        <span class="price-paid">&#8377;350</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Two-Column Content -->
+        <main class="details-layout">
+
+            <!-- Left Column: About, Highlights, Venue, Organiser -->
+            <div class="left-column">
+                <section class="info-card">
+                    <h2 class="section-heading">About the Event</h2>
+                    <p class="description-text">
+                        Lace up your running shoes and join fellow Ahmedabad runners for an energizing morning along the
+                        scenic Sabarmati Riverfront. Starting right at Atal Bridge Plaza, the 10K route offers flat,
+                        traffic-free riverfront promenades and refreshing sunrise views.
+                    </p>
+                    <p class="description-text">
+                        Open to both seasoned runners chasing a personal best and beginners looking for a supportive
+                        community pace. Warm-up stretching begins 15 minutes before the flag-off.
+                    </p>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Event Highlights</h2>
+                    <ul class="highlights-list">
+                        <li>Official 10K timed community run with runner bib included.</li>
+                        <li>Hydration stations with water and electrolytes every 2.5 km.</li>
+                        <li>Guided group warm-up and cool-down stretching at Atal Bridge Plaza.</li>
+                        <li>Finisher e-certificate and healthy post-run breakfast refreshments.</li>
+                        <li>On-site medical support and baggage counter available.</li>
+                    </ul>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Venue &amp; Location</h2>
+                    <p class="detail-row"><strong>Starting Point:</strong> Atal Bridge Plaza, Sabarmati Riverfront</p>
+                    <p class="detail-row"><strong>Complete Address:</strong> West Bank Promenade, Near Sardar Bridge,
+                        Sabarmati Riverfront, Ahmedabad, Gujarat 380009</p>
+                    <p class="detail-row"><strong>Reporting Time:</strong> Sun, Dec 13 &bull; 5:15 AM (Flag-off at 5:45
+                        AM)</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Atal+Bridge+Sabarmati+Riverfront+Ahmedabad"
+                        target="_blank" rel="noopener noreferrer" class="map-btn">
+                        Open in Google Maps &rarr;
+                    </a>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Organiser &amp; Contact Information</h2>
+                    <p class="detail-row"><strong>Organiser:</strong> Sabarmati Striders Running Club</p>
+                    <p class="detail-row"><strong>Email:</strong> runs@sabarmatistriders.in</p>
+                    <p class="detail-row"><strong>Phone:</strong> +91 98250 11420</p>
+                    <p class="detail-row"><strong>Bib Collection Helpdesk:</strong> 7:00 AM - 8:00 PM</p>
+                </section>
+            </div>
+
+            <!-- Right Column: Ticket Booking, Confirmation, Share -->
+            <aside class="right-column">
+                <section class="booking-card">
+                    <h2 class="section-heading">Book Your Tickets</h2>
+                    <span class="availability-tag">Only 38 runner bibs remaining</span>
+
+                    <form action="#booking-confirmation" method="get">
+                        <div class="form-group">
+                            <label for="ticket-type">Ticket Type</label>
+                            <select id="ticket-type" name="ticket_type">
+                                <option value="standard">10K Community Run Bib - &#8377;350</option>
+                                <option value="funrun">5K Morning Fun Run - &#8377;250</option>
+                                <option value="kit">10K Run + Dry-Fit Tee - &#8377;550</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ticket-qty">Number of Tickets</label>
+                            <select id="ticket-qty" name="ticket_qty">
+                                <option value="1">1 Ticket (&#8377;350)</option>
+                                <option value="2">2 Tickets (&#8377;700)</option>
+                                <option value="3">3 Tickets (&#8377;1,050)</option>
+                                <option value="4">4 Tickets (&#8377;1,400)</option>
+                                <option value="5">5 Tickets (&#8377;1,750)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="full_name" placeholder="Enter runner's full name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                        </div>
+
+                        <div class="summary-box">
+                            <div class="summary-line">
+                                <span>10K Community Run (1 &times; &#8377;350)</span>
+                                <span>&#8377;350</span>
+                            </div>
+                            <div class="summary-line">
+                                <span>Platform Fee</span>
+                                <span>&#8377;0</span>
+                            </div>
+                            <div class="summary-total">
+                                <span>Total Amount</span>
+                                <span>&#8377;350</span>
+                            </div>
+                            <p class="summary-note">Note: Automatic total recalculation based on selection requires
+                                JavaScript.</p>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Book Your Tickets</button>
+
+                        <div class="secondary-actions">
+                            <button type="reset" class="btn-secondary">Cancel</button>
+                            <a href="index.html" class="btn-secondary">Go Back</a>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- Booking Confirmation / Ticket Summary -->
+                <section id="booking-confirmation" class="confirmation-box">
+                    <span class="confirmation-badge">Ticket Summary</span>
+                    <h3>Booking Confirmation Preview</h3>
+                    <p><strong>Event:</strong> Riverfront Sunrise 10K Community Run</p>
+                    <p><strong>Date &amp; Time:</strong> Sun, Dec 13 &bull; 5:45 AM</p>
+                    <p><strong>Location:</strong> Atal Bridge Plaza, Sabarmati Riverfront, Ahmedabad</p>
+                    <p><strong>Ticket Price:</strong> &#8377;350 per runner</p>
+                    <p class="summary-note">Submit the form above to preview your booking confirmation. Payment and bib
+                        confirmation require backend support.</p>
+                </section>
+
+                <!-- Share Event -->
+                <section id="share-section" class="info-card">
+                    <h2 class="section-heading">Share This Event</h2>
+                    <p class="description-text">Challenge your running buddies to join the sunrise run.</p>
+                    <div class="share-links">
+                        <a href="mailto:?subject=Riverfront%20Sunrise%2010K%20Community%20Run&body=Join%20me%20for%20the%20Riverfront%20Sunrise%2010K%20Community%20Run%20at%20Atal%20Bridge%20Plaza!"
+                            class="share-pill">Email</a>
+                        <a href="https://wa.me/?text=Join%20the%20Riverfront%20Sunrise%2010K%20Community%20Run%20on%20Dec%2013!"
+                            target="_blank" rel="noopener noreferrer" class="share-pill">WhatsApp</a>
+                        <button type="button" class="share-pill">Copy Link</button>
+                    </div>
+                </section>
+            </aside>
+
+        </main>
+
+        <!-- Related Events Section -->
+        <section class="related-section">
+            <h2 class="related-heading">Related Events</h2>
+            <div class="related-grid">
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/160123-N-MC656-042_%2824280962379%29.jpg/960px-160123-N-MC656-042_%2824280962379%29.jpg"
+                            alt="Outdoor community yoga and wellness session at sunrise">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Sat, Dec 26 &bull; 6:30 AM</p>
+                        <h3 class="card-title">Lakefront Sunrise Yoga &amp; Breathwork</h3>
+                        <p class="card-location">&#128205; Kankaria Lakefront Lawn, Maninagar, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-paid">&#8377;199</span>
+                            <a href="event-lakefront-yoga.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Historic_City_of_Ahmedabad_%2852689603924%29.jpg/960px-Historic_City_of_Ahmedabad_%2852689603924%29.jpg"
+                            alt="Historic architecture of Old City Ahmedabad pols">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Tomorrow &bull; 7:30 AM</p>
+                        <h3 class="card-title">Old City Pols Heritage &amp; Food Walk</h3>
+                        <p class="card-location">&#128205; Sidi Saiyyed Mosque Gate, Lal Darwaza, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-paid">&#8377;450</span>
+                            <a href="event-old-city-walk.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg/960px-Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg"
+                            alt="Evening market and local street food stalls">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Sun, Dec 20 &bull; 3:00 PM</p>
+                        <h3 class="card-title">Weekend Vinyl, Thrift &amp; Craft Bazaar</h3>
+                        <p class="card-location">&#128205; CEPT University Courtyard, Navrangpura, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-free">Free</span>
+                            <a href="event-weekend-bazaar.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+
+</body>
+
+</html>

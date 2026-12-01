@@ -5,14 +5,22 @@
 
 :root {
   /* Exact Brand Color Palette */
-  --color-primary: #29265B;        /* Deep Indigo */
-  --color-secondary: #7655D9;      /* Vibrant Purple */
-  --color-accent: #FF795F;         /* Warm Coral */
-  --color-bg: #F8F7F4;             /* Warm Off-White */
-  --color-card: #FFFFFF;           /* White */
-  --color-text: #25243A;           /* Dark Charcoal */
-  --color-text-muted: #777789;     /* Muted Grey */
-  --color-highlight: #EEE9FF;      /* Lavender */
+  --color-primary: #29265B;
+  /* Deep Indigo */
+  --color-secondary: #7655D9;
+  /* Vibrant Purple */
+  --color-accent: #FF795F;
+  /* Warm Coral */
+  --color-bg: #F8F7F4;
+  /* Warm Off-White */
+  --color-card: #FFFFFF;
+  /* White */
+  --color-text: #25243A;
+  /* Dark Charcoal */
+  --color-text-muted: #777789;
+  /* Muted Grey */
+  --color-highlight: #EEE9FF;
+  /* Lavender */
 
   /* Supporting Tokens */
   --color-border: #E8E5F2;
@@ -782,12 +790,12 @@ select:focus-visible {
   color: var(--color-accent);
 }
 
-.fav-input:checked + .fav-heart {
+.fav-input:checked+.fav-heart {
   background-color: var(--color-accent);
   color: var(--color-card);
 }
 
-.fav-input:checked + .fav-heart svg {
+.fav-input:checked+.fav-heart svg {
   fill: var(--color-card);
 }
 
@@ -906,7 +914,7 @@ select:focus-visible {
   border-color: rgba(118, 85, 217, 0.35);
 }
 
-.filter-radio:checked + .filter-pill {
+.filter-radio:checked+.filter-pill {
   background-color: var(--color-secondary);
   color: var(--color-card);
   border-color: var(--color-secondary);
@@ -1258,19 +1266,19 @@ select:focus-visible {
     width: 100%;
   }
 
-  .nav-toggle-input:checked ~ .nav-menu {
+  .nav-toggle-input:checked~.nav-menu {
     display: flex;
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(1) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(2) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(2) {
     opacity: 0;
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(3) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
 }

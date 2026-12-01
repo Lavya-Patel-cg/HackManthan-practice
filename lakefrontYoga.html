@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acoustic Unplugged Under the Stars - EVENTORA</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        :root {
+            --color-bg: #f6f4f8;
+            --color-surface: #ffffff;
+            --color-tint: #f8f6fc;
+            --color-highlight: #f1effb;
+            --color-primary: #29265b;
+            --color-secondary: #6b4ce6;
+            --color-accent: #ff6f50;
+            --color-accent-hover: #f05b3b;
+            --color-text: #29265b;
+            --color-text-secondary: #4f4b66;
+            --color-text-muted: #7b7594;
+            --color-border: #e8e5f0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        .header-inner,
+        .page-container,
+        .footer-inner {
+            width: 100%;
+            max-width: 100%;
+            margin: 0;
+        }
+
+        .header-inner {
+            padding: 10px clamp(8px, 1.5vw, 16px);
+            gap: 12px;
+        }
+
+        .page-container {
+            padding: 12px clamp(8px, 1.5vw, 16px) 24px;
+        }
+
+        .site-footer {
+            padding: 24px clamp(8px, 1.5vw, 16px) 16px;
+        }
+
+        .top-bar {
+            margin-bottom: 12px;
+            gap: 8px;
+        }
+
+        .event-hero {
+            margin-bottom: 16px;
+        }
+
+        .banner-wrapper {
+            height: clamp(200px, 32vw, 360px);
+        }
+
+        .hero-content {
+            padding: clamp(14px, 2vw, 20px);
+        }
+
+        .event-title {
+            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+            margin-bottom: 12px;
+        }
+
+        .hero-meta-grid,
+        .hero-meta {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 12px;
+            align-items: center;
+            padding-top: 12px;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .hero-meta-grid {
+            grid-template-columns: 1fr 1.2fr auto;
+        }
+
+        .meta-details {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .details-layout {
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .left-column,
+        .right-column {
+            gap: 14px;
+        }
+
+        .info-card,
+        .confirmation-box {
+            padding: clamp(14px, 2vw, 18px);
+        }
+
+        .booking-card-header {
+            padding: 14px 16px;
+        }
+
+        .booking-card-body {
+            padding: 14px 16px 16px;
+        }
+
+        .related-grid {
+            gap: 14px;
+        }
+
+        .footer-grid {
+            gap: 18px;
+            padding-bottom: 20px;
+        }
+
+        img,
+        table,
+        iframe,
+        video {
+            max-width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            .hero-meta-grid,
+            .hero-meta,
+            .details-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .related-grid,
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .related-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- EVENTORA Header Navbar -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="brand-logo">
+                <span class="brand-icon">E</span>
+                <span>EVENTORA</span>
+            </a>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#events" class="nav-link active">Explore Events</a>
+                <a href="index.html#categories" class="nav-link">Categories</a>
+                <a href="index.html#about" class="nav-link">About Us</a>
+            </nav>
+            <a href="index.html#login" class="login-btn">Login / Sign Up</a>
+        </div>
+    </header>
+
+    <div class="page-container">
+
+        <!-- Top Action Bar -->
+        <div class="top-bar">
+            <a href="index.html" class="back-btn">&larr; Back to Events</a>
+            <div class="top-actions">
+                <button type="button" class="action-btn">&#9825; Add to Favourites</button>
+                <a href="#share-section" class="action-btn">Share Event</a>
+            </div>
+        </div>
+
+        <!-- Event Banner and Main Header -->
+        <section class="event-hero">
+            <div class="banner-wrapper">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg/960px-Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg"
+                    alt="Acoustic music performance under warm evening lights" class="event-banner-img">
+                <div class="banner-overlay-badge">
+                    <span class="category-badge">Concerts</span>
+                </div>
+            </div>
+            <div class="hero-content">
+                <h1 class="event-title">Acoustic Unplugged Under the Stars</h1>
+                <div class="hero-meta-grid">
+                    <div class="meta-pill-box">
+                        <span class="meta-pill-label">Date &amp; Time</span>
+                        <p class="meta-date">&#128197; Sat, Dec 12 &bull; 8:00 PM</p>
+                    </div>
+                    <div class="meta-pill-box">
+                        <span class="meta-pill-label">Venue</span>
+                        <p class="meta-location">&#128205; Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
+                    </div>
+                    <div class="price-box">
+                        <span class="price-label">Ticket Price</span>
+                        <span class="price-paid">&#8377;599</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Two-Column Content -->
+        <main class="details-layout">
+
+            <!-- Left Column: About, Highlights, Venue, Organiser -->
+            <div class="left-column">
+                <section class="info-card">
+                    <h2 class="section-heading">About the Event</h2>
+                    <p class="description-text">
+                        Settle into the open-air stone steps of Natrani Amphitheatre for an intimate evening of live
+                        acoustic music, soulful indie vocals, and warm stage lighting under the December night sky.
+                    </p>
+                    <p class="description-text">
+                        Featuring a curated lineup of indie singer-songwriters and percussionists performing
+                        stripped-back originals and classic folk-fusion melodies, this concert is built for listeners
+                        who love pure, unplugged live music.
+                    </p>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Event Highlights</h2>
+                    <ul class="highlights-list">
+                        <li>2.5 hours of live unplugged performances by 3 featured indie acts.</li>
+                        <li>Open-air riverside amphitheatre seating with natural acoustics.</li>
+                        <li>Warm fairy-light stage setup and cosy winter evening ambience.</li>
+                        <li>Artisanal coffee and snack counter available at the courtyard.</li>
+                        <li>Doors open at 7:15 PM for early seating selection.</li>
+                    </ul>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Venue &amp; Location</h2>
+                    <div class="venue-box">
+                        <p class="detail-row"><strong>Venue:</strong> Natrani Amphitheatre</p>
+                        <p class="detail-row"><strong>Complete Address:</strong> Darpana Academy Campus, Near Usmanpura
+                            Garden, Ashram Road, Usmanpura, Ahmedabad, Gujarat 380013</p>
+                        <p class="detail-row"><strong>Show Time:</strong> Sat, Dec 12 &bull; 8:00 PM - 10:30 PM (Gates open
+                            7:15 PM)</p>
+                    </div>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Natrani+Amphitheatre+Usmanpura+Ahmedabad"
+                        target="_blank" rel="noopener noreferrer" class="map-btn">
+                        Open in Google Maps &rarr;
+                    </a>
+                </section>
+
+                <section class="info-card">
+                    <h2 class="section-heading">Organiser &amp; Contact Information</h2>
+                    <div class="organiser-card-row">
+                        <div class="organiser-avatar">NI</div>
+                        <div>
+                            <p class="organiser-name">Natrani Indie Stage</p>
+                            <p class="organiser-role">Verified EVENTORA Organiser</p>
+                        </div>
+                    </div>
+                    <p class="detail-row"><strong>Email:</strong> tickets@natranistage.in</p>
+                    <p class="detail-row"><strong>Phone:</strong> +91 79 2755 8890</p>
+                    <p class="detail-row"><strong>Box Office Hours:</strong> 11:00 AM - 8:00 PM</p>
+                </section>
+            </div>
+
+            <!-- Right Column: Ticket Booking, Confirmation, Share -->
+            <aside class="right-column">
+                <section class="booking-card">
+                    <div class="booking-card-header">
+                        <h2>Book Your Tickets</h2>
+                        <span class="availability-tag">26 amphitheatre seats remaining</span>
+                    </div>
+
+                    <div class="booking-card-body">
+                        <form action="#booking-confirmation" method="get">
+                            <div class="form-group">
+                                <label for="ticket-type">Ticket Type</label>
+                                <select id="ticket-type" name="ticket_type">
+                                    <option value="standard">Amphitheatre General Seat - &#8377;599</option>
+                                    <option value="front">Front Row Cushion Seat - &#8377;899</option>
+                                    <option value="couple">Couple Acoustic Pass (2 Seats) - &#8377;1,099</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ticket-qty">Number of Tickets</label>
+                                <select id="ticket-qty" name="ticket_qty">
+                                    <option value="1">1 Ticket (&#8377;599)</option>
+                                    <option value="2">2 Tickets (&#8377;1,198)</option>
+                                    <option value="3">3 Tickets (&#8377;1,797)</option>
+                                    <option value="4">4 Tickets (&#8377;2,396)</option>
+                                    <option value="5">5 Tickets (&#8377;2,995)</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="full-name">Full Name</label>
+                                <input type="text" id="full-name" name="full_name" placeholder="Enter your full name"
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                            </div>
+
+                            <div class="summary-box">
+                                <div class="summary-line">
+                                    <span>General Seat (1 &times; &#8377;599)</span>
+                                    <span>&#8377;599</span>
+                                </div>
+                                <div class="summary-line">
+                                    <span>Booking Fee</span>
+                                    <span>&#8377;0</span>
+                                </div>
+                                <div class="summary-total">
+                                    <span>Total Amount</span>
+                                    <span>&#8377;599</span>
+                                </div>
+                                <p class="summary-note">Note: Live total calculation when changing seat type or quantity
+                                    requires JavaScript.</p>
+                            </div>
+
+                            <button type="submit" class="btn-primary">Book Your Tickets</button>
+
+                            <div class="secondary-actions">
+                                <button type="reset" class="btn-secondary">Cancel</button>
+                                <a href="index.html" class="btn-secondary">Go Back</a>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Booking Confirmation / Ticket Summary -->
+                <section id="booking-confirmation" class="confirmation-box">
+                    <span class="confirmation-badge">Ticket Summary</span>
+                    <h3>Booking Confirmation Preview</h3>
+                    <p><strong>Event:</strong> Acoustic Unplugged Under the Stars</p>
+                    <p><strong>Date &amp; Time:</strong> Sat, Dec 12 &bull; 8:00 PM</p>
+                    <p><strong>Location:</strong> Natrani Amphitheatre, Usmanpura, Ahmedabad</p>
+                    <p><strong>Ticket Price:</strong> &#8377;599 per seat</p>
+                    <p class="summary-note">Complete the form above and click "Book Your Tickets" to preview
+                        confirmation. Online payment requires backend integration.</p>
+                </section>
+
+                <!-- Share Event -->
+                <section id="share-section" class="info-card">
+                    <h2 class="section-heading">Share This Event</h2>
+                    <p class="description-text">Invite someone who loves live acoustic evenings.</p>
+                    <div class="share-links">
+                        <a href="mailto:?subject=Acoustic%20Unplugged%20Under%20the%20Stars&body=Let%27s%20go%20to%20Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
+                            class="share-pill">Email</a>
+                        <a href="https://wa.me/?text=Acoustic%20Unplugged%20Under%20the%20Stars%20at%20Natrani%20Amphitheatre%20on%20Dec%2012!"
+                            target="_blank" rel="noopener noreferrer" class="share-pill">WhatsApp</a>
+                        <button type="button" class="share-pill">Copy Link</button>
+                    </div>
+                </section>
+            </aside>
+
+        </main>
+
+        <!-- Related Events Section -->
+        <section class="related-section">
+            <h2 class="related-heading">Related Events</h2>
+            <div class="related-grid">
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg/960px-Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg"
+                            alt="Evening market and local street food stalls">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Sun, Dec 20 &bull; 3:00 PM</p>
+                        <h3 class="card-title">Weekend Vinyl, Thrift &amp; Craft Bazaar</h3>
+                        <p class="card-location">&#128205; CEPT University Courtyard, Navrangpura, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-free">Free</span>
+                            <a href="event-weekend-bazaar.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Melaka_Art_Gallery_-_Exhibition_Hall.jpg/960px-Melaka_Art_Gallery_-_Exhibition_Hall.jpg"
+                            alt="Modern Textile & Design Retrospective art gallery hall">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Today &bull; 10:30 AM - 6:30 PM</p>
+                        <h3 class="card-title">Modern Textile &amp; Design Retrospective</h3>
+                        <p class="card-location">&#128205; Amdavad ni Gufa, University Area, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-free">Free</span>
+                            <a href="event-modern-textile.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="card-image-box">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Historic_City_of_Ahmedabad_%2852689603924%29.jpg/960px-Historic_City_of_Ahmedabad_%2852689603924%29.jpg"
+                            alt="Historic architecture of Old City Ahmedabad pols">
+                    </div>
+                    <div class="card-body">
+                        <p class="card-date">&#128197; Tomorrow &bull; 7:30 AM</p>
+                        <h3 class="card-title">Old City Pols Heritage &amp; Food Walk</h3>
+                        <p class="card-location">&#128205; Sidi Saiyyed Mosque Gate, Lal Darwaza, Ahmedabad</p>
+                        <div class="card-footer">
+                            <span class="card-price-paid">&#8377;450</span>
+                            <a href="event-old-city-walk.html" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- EVENTORA Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <span class="brand-icon">E</span>
+                        <span>EVENTORA</span>
+                    </div>
+                    <p class="footer-desc">
+                        Your city guide to live concerts, vibrant flea markets, creative workshops, art exhibitions,
+                        cultural nights, and active community gatherings.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="index.html#events">Explore Events</a>
+                        <a href="index.html#categories">Categories</a>
+                        <a href="index.html#upcoming">Upcoming Schedule</a>
+                        <a href="index.html#create-event-banner">Create Your Event</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Event Categories</h4>
+                    <div class="footer-links">
+                        <a href="event-acoustic-unplugged.html">Concerts</a>
+                        <a href="event-weekend-bazaar.html">Markets &amp; Flea Markets</a>
+                        <a href="event-modern-textile.html">Art &amp; Exhibitions</a>
+                        <a href="event-riverfront-run.html">Sports</a>
+                        <a href="event-old-city-walk.html">Cultural Events</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#128205;</span>402, Heritage
+                        Square, C.G. Road, Navrangpura, Ahmedabad 380009</p>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#9993;</span>hello@eventora.in</p>
+                    <p class="footer-contact-item"><span class="footer-contact-icon">&#128222;</span>+91 79 4000 2480
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 EVENTORA. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Organizer Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
