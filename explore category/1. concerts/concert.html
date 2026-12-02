@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concerts — EVENTORA</title>
+  <meta name="description" content="Discover upcoming live music concerts, indie performances, DJ nights, classical music recitals, and music festivals in Ahmedabad and nearby areas on EVENTORA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="concerts.css">
+</head>
+<body>
+
+  <!-- ========================
+       1. STICKY NAVIGATION BAR
+       ======================== -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" aria-label="EVENTORA Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="8" fill="#29265B"/>
+            <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#EEE9FF" stroke-width="1.8"/>
+            <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+          </svg>
+        </span>
+        <span class="brand-name">EVENTORA</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#featured-events" class="nav-link">Explore Events</a></li>
+          <li><a href="index.html#categories" class="nav-link active">Categories</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+        </ul>
+        <a href="index.html#create-event-banner" class="btn btn-primary nav-cta">Login / Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         2. BREADCRUMB BAR
+         ======================== -->
+    <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+      <div class="container">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">&rarr;</li>
+          <li class="breadcrumb-current" aria-current="page">Concerts</li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ========================
+         3. CONCERTS HERO SECTION
+         ======================== -->
+    <section class="concerts-hero">
+      <div class="concerts-hero-overlay" aria-hidden="true"></div>
+      <div class="container concerts-hero-content">
+        <div class="hero-eyebrow">
+          <span class="coral-dot" aria-hidden="true"></span>
+          <span>Discover Live Music Near You</span>
+        </div>
+
+        <h1 class="concerts-hero-title">Feel the Music. Live the Moment.</h1>
+
+        <p class="concerts-hero-desc">
+          Discover the most exciting live music concerts, performances, and music festivals happening around your city.
+        </p>
+
+        <div class="concerts-hero-actions">
+          <a href="#upcoming-concerts" class="btn btn-coral btn-lg">
+            <span>Explore Concerts</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+          <a href="index.html#create-event-banner" class="btn btn-hero-ghost btn-lg">Host a Music Event</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. CONCERT CATEGORY NAVIGATION
+         ======================== -->
+    <section class="concert-tabs-section" id="concert-categories" aria-label="Concert categories">
+      <div class="container">
+        <div class="concert-tabs-bar">
+          <!-- <a href="#upcoming-concerts" class="concert-tab active">All Concerts</a>
+          <a href="#upcoming-concerts" class="concert-tab">Live Music</a>
+          <a href="#upcoming-concerts" class="concert-tab">Music Festivals</a>
+          <a href="#upcoming-concerts" class="concert-tab">DJ Nights</a>
+          <a href="#upcoming-concerts" class="concert-tab">Classical Music</a>
+          <a href="#upcoming-concerts" class="concert-tab">Indie Artists</a> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. UPCOMING CONCERTS SECTION
+         ======================== -->
+    <section class="section" id="upcoming-concerts">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow eyebrow-coral">Ahmedabad &amp; Nearby Areas</span>
+            <h2 class="section-title">Upcoming Concerts</h2>
+          </div>
+          <p class="section-desc">
+            Sample concert lineup showcasing upcoming live nights, festivals, DJ sets, and classical performances across the city.
+          </p>
+        </div>
+
+        <div class="concerts-grid">
+          <!-- Concert Card 1 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg/960px-A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg"
+                alt="Sabarmati Indie Sunset Live stage and audience"
+              >
+              <span class="concert-badge">Indie Artists</span>
+              <span class="hot-badge">Popular</span>
+              <label class="fav-toggle" aria-label="Save Sabarmati Indie Sunset Live to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Sabarmati Indie Sunset Live</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>Aarav Mehta &amp; The River Collective</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat, Dec 12 • 7:00 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sabarmati Riverfront Event Centre, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹499</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 2 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Defqon.1_2016_RED_stage_crowd_panorama_-_2016-06-25.jpg/960px-Defqon.1_2016_RED_stage_crowd_panorama_-_2016-06-25.jpg"
+                alt="Ahmedabad Electric Music Festival open-air stage"
+              >
+              <span class="concert-badge">Music Festivals</span>
+              <span class="hot-badge">Selling Fast</span>
+              <label class="fav-toggle" aria-label="Save Ahmedabad Electric Music Festival to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Ahmedabad Electric Music Festival</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>DJ Kayaan, Rhea Kapoor &amp; Synth Pulse</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 13 • 5:30 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>GMDC Exhibition Ground, Vastrapur, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹1,299</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 3 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Live_rock_concert_performance_featuring_musicians_playing_guitar_on_stage_at_night_with_vibrant_lighting_effects.jpg/960px-Live_rock_concert_performance_featuring_musicians_playing_guitar_on_stage_at_night_with_vibrant_lighting_effects.jpg"
+                alt="Neon Skyline DJ Night and electronic stage lights"
+              >
+              <span class="concert-badge">DJ Nights</span>
+              <label class="fav-toggle" aria-label="Save Neon Skyline DJ Night to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Neon Skyline DJ &amp; Synth Night</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>DJ Vihaan &amp; Bassline Crew</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Fri, Dec 18 • 8:30 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sindhu Bhavan Courtyard Arena, Bodakdev, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹799</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 4 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg/960px-Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg"
+                alt="Raga & Resonance Indian classical music concert"
+              >
+              <span class="concert-badge">Classical Music</span>
+              <label class="fav-toggle" aria-label="Save Raga & Resonance Classical Evenings to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Raga &amp; Resonance: Classical Evenings</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>Pt. Devendra Joshi &amp; Ustad Tariq Khan</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat, Dec 19 • 6:30 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Tagore Memorial Hall, Paldi, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹399</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 5 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg/960px-Duutop_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg"
+                alt="Acoustic Strings Under the Stars live music performance"
+              >
+              <span class="concert-badge">Live Music</span>
+              <label class="fav-toggle" aria-label="Save Acoustic Strings Under the Stars to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Acoustic Strings Under the Stars</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>Meera Deshmukh &amp; Unplugged Trio</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 20 • 7:30 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Natrani Amphitheatre, Usmanpura, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹599</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 6 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Concert_in_Ohio_.jpg/960px-Concert_in_Ohio_.jpg"
+                alt="GIFT City Winter Beats Festival crowd and stage lights"
+              >
+              <span class="concert-badge">Music Festivals</span>
+              <span class="hot-badge">Weekend Pick</span>
+              <label class="fav-toggle" aria-label="Save GIFT City Winter Beats Festival to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">GIFT City Winter Beats Festival</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>The Echoes, Nisha Nair &amp; Guests</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat, Dec 26 • 6:00 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Central Park Amphitheatre, GIFT City, Gandhinagar</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹999</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 7 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sofia_Talvik_at_Acoustic_Music_San_Diego_%28AMSD%29_Live_Music_-_3_March_2010.jpg/960px-Sofia_Talvik_at_Acoustic_Music_San_Diego_%28AMSD%29_Live_Music_-_3_March_2010.jpg"
+                alt="Live vocalist performing an intimate acoustic concert"
+              >
+              <span class="concert-badge">Indie Artists</span>
+              <label class="fav-toggle" aria-label="Save Kankaria Twilight Indie Showcase to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Kankaria Twilight Indie Showcase</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>Rohan Trivedi &amp; Local Originals</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 27 • 6:45 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Kankaria Lakefront Arena, Maninagar, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price price-free">Free</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Concert Card 8 -->
+          <article class="concert-card">
+            <div class="concert-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mak_Adem_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg/960px-Mak_Adem_Acoustic_music_performance_during_marafiki_night_live_at_asadeva_Dar_es_salaam.jpg"
+                alt="Sufi and folk fusion live band performance"
+              >
+              <span class="concert-badge">Live Music</span>
+              <span class="hot-badge">Year-End Special</span>
+              <label class="fav-toggle" aria-label="Save Sufi & Folk Fusion Night to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="concert-content">
+              <h3 class="concert-title">Sufi &amp; Folk Fusion Night</h3>
+              <div class="concert-artist">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                  <line x1="12" y1="19" x2="12" y2="23"></line>
+                  <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+                <span>Kabir Ensemble Live</span>
+              </div>
+              <div class="concert-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Wed, Dec 30 • 7:30 PM</span>
+              </div>
+              <div class="concert-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Shreyas Amphitheatre, Ambawadi, Ahmedabad</span>
+              </div>
+              <div class="concert-footer">
+                <span class="concert-price">₹449</span>
+                <a href="#why-live-music" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         6. SPECIAL SECTION: WHY EXPERIENCE LIVE MUSIC?
+         ======================== -->
+    <section class="section section-tinted" id="why-live-music">
+      <div class="container">
+        <div class="section-header why-header">
+          <div>
+            <span class="section-eyebrow">The Live Experience</span>
+            <h2 class="section-title">Why Experience Live Music?</h2>
+          </div>
+          <p class="section-desc">
+            Nothing compares to hearing your favourite rhythms live under open skies alongside fellow music lovers.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <!-- Card 1 -->
+          <article class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Feel the Energy</h3>
+            <p>
+              Experience booming live acoustics, dynamic stage lighting, and the electric atmosphere of a crowd singing along in real time.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="why-card">
+            <div class="why-icon why-icon-coral" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18V5l12-2v13"></path>
+                <circle cx="6" cy="18" r="3"></circle>
+                <circle cx="18" cy="16" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Discover New Artists</h3>
+            <p>
+              Support rising indie songwriters, local DJs, and classical maestros performing intimate sets right in your neighbourhood.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3>Create Unforgettable Memories</h3>
+            <p>
+              Turn weekend evenings into lasting stories shared with friends, family, and a vibrant local music community.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       7. FOOTER (SAME AS HOMEPAGE)
+       ======================== -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & About -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo footer-logo" aria-label="EVENTORA Home">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="28" height="28" rx="8" fill="#7655D9"/>
+                <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#FFFFFF" stroke-width="1.8"/>
+                <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+              </svg>
+            </span>
+            <span class="brand-name">EVENTORA</span>
+          </a>
+          <p class="footer-desc">
+            Your city guide to live concerts, vibrant flea markets, creative workshops, art exhibitions, cultural nights, and active community gatherings.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#top" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#featured-events">Explore Events</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#upcoming-events">Upcoming Schedule</a></li>
+            <li><a href="index.html#create-event-banner">Create Your Event</a></li>
+          </ul>
+        </div>
+
+        <!-- Event Categories -->
+        <div class="footer-col">
+          <h4>Event Categories</h4>
+          <ul class="footer-links">
+            <li><a href="concerts.html">Concerts</a></li>
+            <li><a href="index.html#categories">Markets &amp; Flea Markets</a></li>
+            <li><a href="index.html#categories">Workshops</a></li>
+            <li><a href="index.html#categories">Art &amp; Exhibitions</a></li>
+            <li><a href="index.html#categories">Sports</a></li>
+            <li><a href="index.html#categories">Cultural Events</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>402, Heritage Square, C.G. Road, Navrangpura, Ahmedabad 380009</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:hello@eventora.in">hello@eventora.in</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+917940002480">+91 79 4000 2480</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 EVENTORA. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#top">Privacy Policy</a>
+          <a href="#top">Terms of Service</a>
+          <a href="#top">Organizer Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

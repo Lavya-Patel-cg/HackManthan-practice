@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art &amp; Exhibitions — EVENTORA</title>
+  <meta name="description" content="Discover inspiring art exhibitions, painting galleries, photography showcases, sculpture parks, and digital art installations in Ahmedabad on EVENTORA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="art-exhibitions.css">
+</head>
+<body>
+
+  <!-- ========================
+       1. STICKY NAVIGATION BAR (SAME AS HOMEPAGE)
+       ======================== -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" aria-label="EVENTORA Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="8" fill="#29265B"/>
+            <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#EEE9FF" stroke-width="1.8"/>
+            <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+          </svg>
+        </span>
+        <span class="brand-name">EVENTORA</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#featured-events" class="nav-link">Explore Events</a></li>
+          <li><a href="index.html#categories" class="nav-link active">Categories</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+        </ul>
+        <a href="index.html#create-event-banner" class="btn btn-primary nav-cta">Login / Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         2. BREADCRUMB BAR
+         ======================== -->
+    <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+      <div class="container">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">&rarr;</li>
+          <li class="breadcrumb-current" aria-current="page">Art &amp; Exhibitions</li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ========================
+         3. ART & EXHIBITIONS HERO SECTION
+         ======================== -->
+    <section class="art-hero">
+      <div class="art-hero-overlay" aria-hidden="true"></div>
+      <div class="container art-hero-content">
+        <div class="art-hero-eyebrow">
+          <span class="coral-dot" aria-hidden="true"></span>
+          <span>Galleries &amp; Visual Culture</span>
+        </div>
+
+        <h1 class="art-hero-title">Discover Art. Experience Creativity.</h1>
+
+        <p class="art-hero-desc">
+          Step into a world of creativity, explore inspiring exhibitions, discover talented artists, and experience art in different forms.
+        </p>
+
+        <div class="art-hero-actions">
+          <a href="#upcoming-exhibitions" class="btn btn-coral btn-lg">
+            <span>Explore Exhibitions</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+          <a href="#host-exhibition" class="btn btn-hero-ghost btn-lg">Host an Exhibition</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. EXPLORE BY ART CATEGORY
+         ======================== -->
+    <section class="art-categories-section" id="art-categories" aria-label="Explore by Art Category">
+      <div class="container">
+        <div class="art-categories-header">
+          <span class="section-eyebrow">Browse Mediums</span>
+          <h2 class="art-categories-title">Explore by Art Category</h2>
+        </div>
+
+        <div class="art-categories-grid">
+          <a href="#upcoming-exhibitions" class="art-cat-chip active">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </span>
+            <span>All Exhibitions</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+              </svg>
+            </span>
+            <span>Painting &amp; Drawing</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </span>
+            <span>Photography</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+              </svg>
+            </span>
+            <span>Sculpture &amp; Installation</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </span>
+            <span>Digital Art</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </span>
+            <span>Art Galleries</span>
+          </a>
+
+          <a href="#upcoming-exhibitions" class="art-cat-chip">
+            <span class="art-cat-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </span>
+            <span>Cultural Exhibitions</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. UPCOMING ART & EXHIBITION EVENTS
+         ======================== -->
+    <section class="section" id="upcoming-exhibitions">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow eyebrow-coral">Ahmedabad Showcase</span>
+            <h2 class="section-title">Upcoming Art &amp; Exhibition Events</h2>
+          </div>
+          <p class="section-desc">
+            Sample exhibition listings featuring paintings, photography, sculptures, digital installations, and traditional craft displays across Ahmedabad.
+          </p>
+        </div>
+
+        <div class="exhibitions-grid">
+          <!-- Exhibition Card 1 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg/960px-Edouard_Manet_-_Le_Chemin_de_fer_-_Google_Art_Project.jpg"
+                alt="The Colours of India painting exhibition artwork"
+              >
+              <span class="event-badge">Painting &amp; Drawing</span>
+              <span class="hot-badge">Featured</span>
+              <label class="fav-toggle" aria-label="Save The Colours of India Painting Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">The Colours of India – Painting Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Rohan Verma • Kalakshetra Collective</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 12 – Dec 20 • 11:00 AM – 7:00 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Archer Art Gallery, Ambawadi, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price price-free">Free</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 2 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Historic_City_of_Ahmedabad_%2852689603924%29.jpg/960px-Historic_City_of_Ahmedabad_%2852689603924%29.jpg"
+                alt="Through the Lens photography exhibition of Ahmedabad cityscapes"
+              >
+              <span class="event-badge">Photography</span>
+              <label class="fav-toggle" aria-label="Save Through the Lens Photography Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Through the Lens – Photography Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Meera Patel • Ahmedabad Lens Guild</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 13 – Dec 22 • 10:30 AM – 6:30 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Amdavad ni Gufa, University Area, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price">₹150</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 3 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Melaka_Art_Gallery_-_Exhibition_Hall.jpg/960px-Melaka_Art_Gallery_-_Exhibition_Hall.jpg"
+                alt="Modern Art & Beyond contemporary art gallery hall"
+              >
+              <span class="event-badge">Art Galleries</span>
+              <span class="hot-badge">Curator Pick</span>
+              <label class="fav-toggle" aria-label="Save Modern Art & Beyond Contemporary Art to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Modern Art &amp; Beyond – Contemporary Art</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Aarav Shah &amp; Studio Nine</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 14 – Dec 24 • 11:00 AM – 8:00 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Kanoria Centre for Arts, Navrangpura, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price">₹250</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 4 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Corning_Museum_of_Glass_-_20220212_-_08_-_Contemporary_Art_%2B_Design_gallery.jpg/960px-Corning_Museum_of_Glass_-_20220212_-_08_-_Contemporary_Art_%2B_Design_gallery.jpg"
+                alt="The Sculpture Garden modern sculpture and glass installations"
+              >
+              <span class="event-badge">Sculpture &amp; Installation</span>
+              <label class="fav-toggle" aria-label="Save The Sculpture Garden Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">The Sculpture Garden – Sculpture Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Kiran Joshi • Form &amp; Stone Collective</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 18 – Dec 28 • 9:00 AM – 7:00 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sabarmati Riverfront Art Park, Paldi, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price price-free">Free</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 5 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg/960px-A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg"
+                alt="Digital Dreams immersive light and digital art exhibition"
+              >
+              <span class="event-badge">Digital Art</span>
+              <span class="hot-badge">Immersive</span>
+              <label class="fav-toggle" aria-label="Save Digital Dreams Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Digital Dreams – Digital Art Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Niharika Desai • Pixel &amp; Light Lab</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 19 – Dec 29 • 12:00 PM – 9:00 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sindhu Bhavan Design Pavilion, Bodakdev, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price">₹399</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 6 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ernst_Ludwig_Kirchner_-_Poster_for_the_exhibition_for_the_artists%27_group_%22Die_Br%C3%BCcke%22_at_the_Arnold_Gallery_Dresden_-_Google_Art_Project.jpg/960px-Ernst_Ludwig_Kirchner_-_Poster_for_the_exhibition_for_the_artists%27_group_%22Die_Br%C3%BCcke%22_at_the_Arnold_Gallery_Dresden_-_Google_Art_Project.jpg"
+                alt="Stories on Canvas local artists print and painting showcase"
+              >
+              <span class="event-badge">Painting &amp; Drawing</span>
+              <label class="fav-toggle" aria-label="Save Stories on Canvas Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Stories on Canvas – Local Artists Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Gujarat Young Painters Guild</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 20 – Dec 30 • 11:00 AM – 7:30 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Hutheesing Visual Art Centre, University Rd, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price price-free">Free</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 7 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg/960px-Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg"
+                alt="Heritage & Culture traditional Indian art exhibition"
+              >
+              <span class="event-badge">Cultural Exhibitions</span>
+              <label class="fav-toggle" aria-label="Save Heritage & Culture Traditional Art Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Heritage &amp; Culture – Traditional Art Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Shilpa Dave • Crafts of Gujarat</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 21 – Dec 31 • 10:00 AM – 6:30 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sanskar Kendra Museum, Paldi, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price">₹100</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Exhibition Card 8 -->
+          <article class="event-card">
+            <div class="event-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Contemporary_Art_%2B_Design_Gallery%2C_Corning_Museum_of_Glass%2C_Corning%2C_New_York_-_20230117.jpg/960px-Contemporary_Art_%2B_Design_Gallery%2C_Corning_Museum_of_Glass%2C_Corning%2C_New_York_-_20230117.jpg"
+                alt="Creative Expressions mixed media art gallery exhibition"
+              >
+              <span class="event-badge">Art Galleries</span>
+              <span class="hot-badge">New</span>
+              <label class="fav-toggle" aria-label="Save Creative Expressions Mixed Media Exhibition to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="event-content">
+              <h3 class="event-title">Creative Expressions – Mixed Media Exhibition</h3>
+              <div class="event-organizer">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Devika Rao &amp; Guest Creators</span>
+              </div>
+              <div class="event-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Dec 26 – Jan 3 • 11:30 AM – 8:00 PM</span>
+              </div>
+              <div class="event-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>CEPT Exhibition Hall, Navrangpura, Ahmedabad</span>
+              </div>
+              <div class="event-footer">
+                <span class="event-price">₹199</span>
+                <a href="#explore-art" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         6. FEATURED SECTION: EXPLORE THE WORLD OF ART
+         ======================== -->
+    <section class="section section-tinted" id="explore-art">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Curated Perspectives</span>
+            <h2 class="section-title">Explore the World of Art</h2>
+          </div>
+          <p class="section-desc">
+            Step inside Ahmedabad's galleries, studio open houses, and public installations to experience visual storytelling up close.
+          </p>
+        </div>
+
+        <div class="featured-art-grid">
+          <!-- Feature Block 1 -->
+          <article class="art-feature-card">
+            <div class="art-feature-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Japanese_wheel_pottery_workshop.jpg/960px-Japanese_wheel_pottery_workshop.jpg"
+                alt="Local artist crafting handmade work in a studio"
+              >
+              <span class="art-feature-tag">Local Talent</span>
+            </div>
+            <div class="art-feature-body">
+              <h3>Discover Local Artists</h3>
+              <p>Explore creative work from talented artists.</p>
+            </div>
+          </article>
+
+          <!-- Feature Block 2 -->
+          <article class="art-feature-card">
+            <div class="art-feature-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Contemporary_Art_%2B_Design_Gallery%2C_Corning_Museum_of_Glass%2C_Corning%2C_New_York_-_20230117.jpg/960px-Contemporary_Art_%2B_Design_Gallery%2C_Corning_Museum_of_Glass%2C_Corning%2C_New_York_-_20230117.jpg"
+                alt="Contemporary sculptures, glass art, and modern gallery installations"
+              >
+              <span class="art-feature-tag">Diverse Mediums</span>
+            </div>
+            <div class="art-feature-body">
+              <h3>Experience Art Differently</h3>
+              <p>Discover paintings, photography, sculptures, and digital installations.</p>
+            </div>
+          </article>
+
+          <!-- Feature Block 3 -->
+          <article class="art-feature-card">
+            <div class="art-feature-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Melaka_Art_Gallery_-_Exhibition_Hall.jpg/960px-Melaka_Art_Gallery_-_Exhibition_Hall.jpg"
+                alt="Exhibition hall celebrating painting and visual creativity"
+              >
+              <span class="art-feature-tag tag-coral">Art Community</span>
+            </div>
+            <div class="art-feature-body">
+              <h3>Celebrate Creativity</h3>
+              <p>Attend exhibitions and connect with the artistic community.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         7. WHY VISIT ART EXHIBITIONS?
+         ======================== -->
+    <section class="section" id="why-art">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Inspiration &amp; Culture</span>
+            <h2 class="section-title">Why Visit Art Exhibitions?</h2>
+          </div>
+          <p class="section-desc">
+            Spend a thoughtful afternoon surrounded by fresh colour, craft, and meaningful creative dialogue.
+          </p>
+        </div>
+
+        <div class="why-art-grid">
+          <!-- Highlight 1 -->
+          <article class="why-art-card">
+            <div class="why-art-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"></path>
+                <path d="M10 22h4"></path>
+                <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path>
+              </svg>
+            </div>
+            <h3>Get Inspired</h3>
+            <p>Discover new ideas and creative perspectives.</p>
+          </article>
+
+          <!-- Highlight 2 -->
+          <article class="why-art-card">
+            <div class="why-art-icon why-art-icon-coral" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+              </svg>
+            </div>
+            <h3>Support Local Artists</h3>
+            <p>Explore and appreciate emerging talent.</p>
+          </article>
+
+          <!-- Highlight 3 -->
+          <article class="why-art-card">
+            <div class="why-art-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+            </div>
+            <h3>Explore Different Art Forms</h3>
+            <p>Experience different styles and artistic expressions.</p>
+          </article>
+
+          <!-- Highlight 4 -->
+          <article class="why-art-card">
+            <div class="why-art-icon why-art-icon-coral" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Connect with Creativity</h3>
+            <p>Meet artists and people who appreciate art.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         8. HOST AN EXHIBITION BANNER
+         ======================== -->
+    <section class="promo-banner" id="host-exhibition">
+      <div class="container promo-inner">
+        <div class="promo-content">
+          <span class="promo-eyebrow">
+            <span class="coral-dot" aria-hidden="true"></span>
+            Exhibitions &amp; Galleries
+          </span>
+          <h2 class="promo-title">Are You an Artist or an Organizer?</h2>
+          <p class="promo-desc">
+            Showcase your creativity, connect with art lovers, and bring your exhibition to a wider audience with EVENTORA.
+          </p>
+        </div>
+        <div class="promo-action">
+          <a href="index.html#create-event-banner" class="btn btn-coral btn-lg">
+            <span>Host an Exhibition</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </a>
+          <span class="promo-note">Quick listing • Reach art lovers across Ahmedabad</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       9. FOOTER (SAME AS HOMEPAGE)
+       ======================== -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & About -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo footer-logo" aria-label="EVENTORA Home">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="28" height="28" rx="8" fill="#7655D9"/>
+                <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#FFFFFF" stroke-width="1.8"/>
+                <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+              </svg>
+            </span>
+            <span class="brand-name">EVENTORA</span>
+          </a>
+          <p class="footer-desc">
+            Your city guide to live concerts, vibrant flea markets, creative workshops, art exhibitions, cultural nights, and active community gatherings.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#top" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#featured-events">Explore Events</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#upcoming-events">Upcoming Schedule</a></li>
+            <li><a href="index.html#create-event-banner">Create Your Event</a></li>
+          </ul>
+        </div>
+
+        <!-- Event Categories -->
+        <div class="footer-col">
+          <h4>Event Categories</h4>
+          <ul class="footer-links">
+            <li><a href="concerts.html">Concerts</a></li>
+            <li><a href="markets.html">Markets &amp; Flea Markets</a></li>
+            <li><a href="workshops.html">Workshops</a></li>
+            <li><a href="art-exhibitions.html">Art &amp; Exhibitions</a></li>
+            <li><a href="index.html#categories">Sports</a></li>
+            <li><a href="index.html#categories">Cultural Events</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>402, Heritage Square, C.G. Road, Navrangpura, Ahmedabad 380009</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:hello@eventora.in">hello@eventora.in</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+917940002480">+91 79 4000 2480</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 EVENTORA. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#top">Privacy Policy</a>
+          <a href="#top">Terms of Service</a>
+          <a href="#top">Organizer Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

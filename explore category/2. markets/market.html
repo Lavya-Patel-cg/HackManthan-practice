@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markets &amp; Flea Markets — EVENTORA</title>
+  <meta name="description" content="Explore vibrant local markets, flea markets, street bazaars, handicraft fairs, vintage markets, and night food festivals in Ahmedabad and nearby areas on EVENTORA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="markets.css">
+</head>
+<body>
+
+  <!-- ========================
+       1. STICKY NAVIGATION BAR
+       ======================== -->
+  <header class="navbar" id="top">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" aria-label="EVENTORA Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="8" fill="#29265B"/>
+            <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#EEE9FF" stroke-width="1.8"/>
+            <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+          </svg>
+        </span>
+        <span class="brand-name">EVENTORA</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#featured-events" class="nav-link">Explore Events</a></li>
+          <li><a href="index.html#categories" class="nav-link active">Categories</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+        </ul>
+        <a href="index.html#create-event-banner" class="btn btn-primary nav-cta">Login / Sign Up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         2. BREADCRUMB BAR
+         ======================== -->
+    <nav class="breadcrumb-bar" aria-label="Breadcrumb">
+      <div class="container">
+        <ol class="breadcrumb-list">
+          <li><a href="index.html">Home</a></li>
+          <li class="breadcrumb-sep" aria-hidden="true">&rarr;</li>
+          <li class="breadcrumb-current" aria-current="page">Markets &amp; Flea Markets</li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ========================
+         3. MARKETS HERO SECTION
+         ======================== -->
+    <section class="markets-hero">
+      <div class="markets-hero-overlay" aria-hidden="true"></div>
+      <div class="container markets-hero-content">
+        <div class="hero-eyebrow">
+          <span class="coral-dot" aria-hidden="true"></span>
+          <span>Discover the Hidden Gems of Your City</span>
+        </div>
+
+        <h1 class="markets-hero-title">Explore. Shop. Discover Something Unique.</h1>
+
+        <p class="markets-hero-desc">
+          Discover vibrant local markets, flea markets, street shopping, handmade crafts, vintage finds, and unique products around your city.
+        </p>
+
+        <div class="markets-hero-actions">
+          <a href="#upcoming-markets" class="btn btn-coral btn-lg">
+            <span>Explore Markets</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+          <a href="#featured-treasures" class="btn btn-hero-ghost btn-lg">Browse Highlights</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         4. MARKET CATEGORY NAVIGATION
+         ======================== -->
+    <section class="market-tabs-section" id="market-categories" aria-label="Market categories">
+      <div class="container">
+        <div class="market-tabs-bar">
+          <!-- <a href="#upcoming-markets" class="market-tab active">All Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Flea Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Street Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Handicraft Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Vintage Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Food Markets</a>
+          <a href="#upcoming-markets" class="market-tab">Night Markets</a> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         5. UPCOMING MARKETS SECTION
+         ======================== -->
+    <section class="section" id="upcoming-markets">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow eyebrow-coral">Ahmedabad &amp; Nearby Areas</span>
+            <h2 class="section-title">Markets Happening Around You</h2>
+          </div>
+          
+        </div>
+
+        <div class="markets-grid">
+          <!-- Market Card 1 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/DSCF0642_Evening_buzz_at_a_colorful_outdoor_night_market_-_lights_food_stalls_and_crowds_enjoying_the_lively_atmosphere.jpg/960px-DSCF0642_Evening_buzz_at_a_colorful_outdoor_night_market_-_lights_food_stalls_and_crowds_enjoying_the_lively_atmosphere.jpg"
+                alt="Ahmedabad Flea Market outdoor stalls and evening shoppers"
+              >
+              <span class="market-badge">Flea Market</span>
+              <span class="hot-badge">Popular</span>
+              <label class="fav-toggle" aria-label="Save Ahmedabad Flea Market to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Ahmedabad Flea Market</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Flea &amp; Lifestyle Pop-up</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat–Sun, Dec 12–13 • 4:00 PM – 11:00 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sindhu Bhavan Road Lawns, Bodakdev, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price">₹149</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 2 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kirkgate_Market%2C_Leeds_-_outdoor_stalls_%28geograph_6777304%29.jpg/960px-Kirkgate_Market%2C_Leeds_-_outdoor_stalls_%28geograph_6777304%29.jpg"
+                alt="Sunday Street Bazaar open-air shopping stalls"
+              >
+              <span class="market-badge">Street Market</span>
+              <label class="fav-toggle" aria-label="Save Sunday Street Bazaar to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Sunday Street Bazaar</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Open-Air Street Market</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 13 • 9:00 AM – 8:00 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Sabarmati Riverfront Promenade, Paldi, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price price-free">Free</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 3 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Japanese_wheel_pottery_workshop.jpg/960px-Japanese_wheel_pottery_workshop.jpg"
+                alt="Handmade & Crafts Market pottery and artisan goods"
+              >
+              <span class="market-badge">Handicraft Market</span>
+              <label class="fav-toggle" aria-label="Save Handmade & Crafts Market to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Handmade &amp; Crafts Market</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Artisan Handicraft Fair</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat, Dec 19 • 11:00 AM – 9:00 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>CEPT University Courtyard, Navrangpura, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price">₹99</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 4 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/8/8b/High_Street_Outdoor_Market_stalls%2C_Honiton_-_geograph.org.uk_-_5485683.jpg"
+                alt="Vintage Finds Market street stalls and collectibles"
+              >
+              <span class="market-badge">Vintage Market</span>
+              <label class="fav-toggle" aria-label="Save Vintage Finds Market to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Vintage Finds Market</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Thrift, Vinyl &amp; Antiques</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 20 • 10:30 AM – 7:30 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Law Garden Heritage Lane, Ellisbridge, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price price-free">Free</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 5 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/DFC_2865_A_bustling_night_market_fills_the_street_with_crowds_food_stalls_and_decorative_lights_creating_a_festive_atmosphere.jpg/960px-DFC_2865_A_bustling_night_market_fills_the_street_with_crowds_food_stalls_and_decorative_lights_creating_a_festive_atmosphere.jpg"
+                alt="Night Shopping Festival illuminated market street"
+              >
+              <span class="market-badge">Night Market</span>
+              <span class="hot-badge">Evening Vibe</span>
+              <label class="fav-toggle" aria-label="Save Night Shopping Festival to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Night Shopping Festival</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Festive Night Bazaar</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Fri–Sat, Dec 18–19 • 6:00 PM – 12:00 AM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>GMDC Ground Annex, Vastrapur, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price">₹199</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 6 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg/960px-Food_and_beer_stalls_at_a_night_festival%2C_Kanazawa%2C_September_2024.jpg"
+                alt="Local Food & Flea Fest street food and craft stalls"
+              >
+              <span class="market-badge">Food Market</span>
+              <span class="hot-badge">Foodie Pick</span>
+              <label class="fav-toggle" aria-label="Save Local Food & Flea Fest to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Local Food &amp; Flea Fest</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Street Food &amp; Pop-up Stalls</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat–Sun, Dec 26–27 • 5:00 PM – 11:30 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Kankaria Lakefront Lawn, Maninagar, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price">₹99</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 7 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Japanese_wheel_pottery_workshop_02.jpg/960px-Japanese_wheel_pottery_workshop_02.jpg"
+                alt="Artisans' Weekend Market handmade ceramics and decor"
+              >
+              <span class="market-badge">Handicraft Market</span>
+              <label class="fav-toggle" aria-label="Save Artisans' Weekend Market to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Artisans' Weekend Market</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Makers &amp; Studio Collective</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sat, Dec 26 • 11:00 AM – 8:30 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Central Vista Plaza, Sector 11, Gandhinagar</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price price-free">Free</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Market Card 8 -->
+          <article class="market-card">
+            <div class="market-media">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Market_hall_and_outdoor_stalls_-_geograph.org.uk_-_2162865.jpg"
+                alt="Urban Street Shopping Market outdoor tents and shoppers"
+              >
+              <span class="market-badge">Street Market</span>
+              <span class="hot-badge">Free Entry</span>
+              <label class="fav-toggle" aria-label="Save Urban Street Shopping Market to favourites">
+                <input type="checkbox" class="fav-input">
+                <span class="fav-heart">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                </span>
+              </label>
+            </div>
+            <div class="market-content">
+              <h3 class="market-title">Urban Street Shopping Market</h3>
+              <div class="market-type">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                <span>Fashion, Decor &amp; Street Finds</span>
+              </div>
+              <div class="market-datetime">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span>Sun, Dec 27 • 3:00 PM – 10:30 PM</span>
+              </div>
+              <div class="market-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Prahlad Nagar Garden Avenue, Satellite, Ahmedabad</span>
+              </div>
+              <div class="market-footer">
+                <span class="market-price price-free">Free</span>
+                <a href="#featured-treasures" class="btn btn-card">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         6. FEATURED SECTION: FIND SOMETHING DIFFERENT EVERY TIME
+         ======================== -->
+    <section class="section section-tinted" id="featured-treasures">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Curated Stalls</span>
+            <h2 class="section-title">Find Something Different Every Time</h2>
+          </div>
+          <p class="section-desc">
+            Every weekend bazaar brings fresh makers, curated vintage racks, and comforting street food aromas.
+          </p>
+        </div>
+
+        <div class="featured-grid">
+          <!-- Featured Card 1: Handmade Treasures -->
+          <article class="treasure-card">
+            <div class="treasure-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Japanese_wheel_pottery_workshop.jpg/960px-Japanese_wheel_pottery_workshop.jpg"
+                alt="Handmade pottery, artwork, and artisan crafts"
+              >
+              <span class="treasure-tag">Artisan Made</span>
+            </div>
+            <div class="treasure-body">
+              <h3>Handmade Treasures</h3>
+              <p>Discover handmade products, artwork, jewellery, and crafts.</p>
+            </div>
+          </article>
+
+          <!-- Featured Card 2: Vintage & Thrift Finds -->
+          <article class="treasure-card">
+            <div class="treasure-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Corning_Museum_of_Glass_-_20220212_-_08_-_Contemporary_Art_%2B_Design_gallery.jpg/960px-Corning_Museum_of_Glass_-_20220212_-_08_-_Contemporary_Art_%2B_Design_gallery.jpg"
+                alt="Curated vintage design objects and collectable finds"
+              >
+              <span class="treasure-tag">One of a Kind</span>
+            </div>
+            <div class="treasure-body">
+              <h3>Vintage &amp; Thrift Finds</h3>
+              <p>Explore unique vintage items, accessories, and second-hand treasures.</p>
+            </div>
+          </article>
+
+          <!-- Featured Card 3: Local Flavours -->
+          <article class="treasure-card">
+            <div class="treasure-media">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Street_Food_Festival_in_Sarajevo_Old_Town.JPG/960px-Street_Food_Festival_in_Sarajevo_Old_Town.JPG"
+                alt="Lively street food stalls serving local specialities"
+              >
+              <span class="treasure-tag tag-coral">Street Eats</span>
+            </div>
+            <div class="treasure-body">
+              <h3>Local Flavours</h3>
+              <p>Experience local street food, snacks, and delicious regional specialities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         7. WHY VISIT LOCAL MARKETS?
+         ======================== -->
+    <section class="section" id="why-markets">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Community &amp; Craft</span>
+            <h2 class="section-title">Why Visit Local Markets?</h2>
+          </div>
+          <p class="section-desc">
+            
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <!-- Highlight 1 -->
+          <article class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+              </svg>
+            </div>
+            <h3>Support Local Businesses</h3>
+            <p>Shop directly from neighbourhood artisans, indie labels, and homegrown small-batch makers.</p>
+          </article>
+
+          <!-- Highlight 2 -->
+          <article class="why-card">
+            <div class="why-icon why-icon-coral" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Discover Unique Products</h3>
+            <p>Find handcrafted pieces, limited-run art prints, and vintage curios you will not see in malls.</p>
+          </article>
+
+          <!-- Highlight 3 -->
+          <article class="why-card">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Experience Local Culture</h3>
+            <p>Enjoy live acoustic corners, folk artistry, and warm community conversations under festive lights.</p>
+          </article>
+
+          <!-- Highlight 4 -->
+          <article class="why-card">
+            <div class="why-icon why-icon-coral" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                <line x1="7" y1="7" x2="7.01" y2="7"></line>
+              </svg>
+            </div>
+            <h3>Enjoy Affordable Shopping</h3>
+            <p>Browse budget-friendly street stalls, thrift treasures, and fair maker prices with plenty of free-entry venues.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       8. FOOTER (SAME AS HOMEPAGE)
+       ======================== -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand & About -->
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo footer-logo" aria-label="EVENTORA Home">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="28" height="28" rx="8" fill="#7655D9"/>
+                <path d="M8.5 10.2C8.5 9.26112 9.26112 8.5 10.2 8.5H17.8C18.7389 8.5 19.5 9.26112 19.5 10.2V12.2C18.5059 12.2 17.7 13.0059 17.7 14C17.7 14.9941 18.5059 15.8 19.5 15.8V17.8C19.5 18.7389 18.7389 19.5 17.8 19.5H10.2C9.26112 19.5 8.5 18.7389 8.5 17.8V15.8C9.49411 15.8 10.3 14.9941 10.3 14C10.3 13.0059 9.49411 12.2 8.5 12.2V10.2Z" stroke="#FFFFFF" stroke-width="1.8"/>
+                <circle cx="14" cy="14" r="2.2" fill="#FF795F"/>
+              </svg>
+            </span>
+            <span class="brand-name">EVENTORA</span>
+          </a>
+          <p class="footer-desc">
+            Your city guide to live concerts, vibrant flea markets, creative workshops, art exhibitions, cultural nights, and active community gatherings.
+          </p>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#top" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="X / Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="#top" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#featured-events">Explore Events</a></li>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#upcoming-events">Upcoming Schedule</a></li>
+            <li><a href="index.html#create-event-banner">Create Your Event</a></li>
+          </ul>
+        </div>
+
+        <!-- Event Categories -->
+        <div class="footer-col">
+          <h4>Event Categories</h4>
+          <ul class="footer-links">
+            <li><a href="concerts.html">Concerts</a></li>
+            <li><a href="markets.html">Markets &amp; Flea Markets</a></li>
+            <li><a href="index.html#categories">Workshops</a></li>
+            <li><a href="index.html#categories">Art &amp; Exhibitions</a></li>
+            <li><a href="index.html#categories">Sports</a></li>
+            <li><a href="index.html#categories">Cultural Events</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>402, Heritage Square, C.G. Road, Navrangpura, Ahmedabad 380009</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:hello@eventora.in">hello@eventora.in</a>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <a href="tel:+917940002480">+91 79 4000 2480</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 EVENTORA. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#top">Privacy Policy</a>
+          <a href="#top">Terms of Service</a>
+          <a href="#top">Organizer Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

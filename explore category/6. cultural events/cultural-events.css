@@ -1,0 +1,1121 @@
+/* ==========================================================================
+   EVENTORA - Cultural Events Page (Standalone Stylesheet)
+   Pure CSS3 | Zero Dependencies | Responsive Flexbox & Grid
+   ========================================================================== */
+
+:root {
+  --indigo: #29265B;
+  --indigo-dark: #1d1a45;
+  --purple: #7655D9;
+  --purple-dark: #6040c2;
+  --coral: #FF795F;
+  --coral-dark: #e8634a;
+  --bg: #F8F7F4;
+  --white: #FFFFFF;
+  --text: #25243A;
+  --muted: #777789;
+  --lavender: #EEE9FF;
+  --border: rgba(41, 38, 91, 0.09);
+  --shadow-sm: 0 4px 16px rgba(41, 38, 91, 0.06);
+  --shadow-md: 0 12px 32px rgba(41, 38, 91, 0.1);
+  --shadow-lg: 0 20px 44px rgba(41, 38, 91, 0.14);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --transition: 0.25s ease;
+}
+
+/* ==========================================================================
+   Base Reset & Global Typography
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==========================================================================
+   Reusable Buttons
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--radius-pill);
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform var(--transition), background-color var(--transition),
+    border-color var(--transition), color var(--transition), box-shadow var(--transition);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
+
+.btn-lg {
+  padding: 14px 30px;
+  font-size: 1rem;
+}
+
+.btn-card {
+  padding: 10px 18px;
+  font-size: 0.88rem;
+  background-color: var(--indigo);
+  color: var(--white);
+}
+
+.btn-card:hover {
+  background-color: var(--purple);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(118, 85, 217, 0.25);
+}
+
+.btn-coral {
+  background-color: var(--coral);
+  color: var(--white);
+  box-shadow: 0 10px 24px rgba(255, 121, 95, 0.34);
+}
+
+.btn-coral:hover {
+  background-color: var(--coral-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255, 121, 95, 0.44);
+}
+
+.btn-hero-ghost {
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.btn-hero-ghost:hover {
+  background-color: var(--white);
+  color: var(--indigo);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-login {
+  padding: 9px 20px;
+  font-size: 0.9rem;
+  color: var(--indigo);
+  border-color: rgba(41, 38, 91, 0.2);
+  background-color: transparent;
+}
+
+.btn-login:hover {
+  background-color: var(--lavender);
+  border-color: var(--purple);
+  color: var(--indigo);
+}
+
+.btn-signup {
+  padding: 9px 22px;
+  font-size: 0.9rem;
+  background-color: var(--purple);
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(118, 85, 217, 0.25);
+}
+
+.btn-signup:hover {
+  background-color: var(--indigo);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(41, 38, 91, 0.28);
+}
+
+/* ==========================================================================
+   Navigation Bar (White Background + Deep Indigo Text)
+   ========================================================================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 20px rgba(41, 38, 91, 0.04);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 76px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(135deg, var(--indigo) 0%, var(--purple) 100%);
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 800;
+  box-shadow: 0 6px 14px rgba(118, 85, 217, 0.28);
+}
+
+.brand-name {
+  font-size: 1.32rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--indigo);
+}
+
+.coral-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--coral);
+  flex-shrink: 0;
+}
+
+.nav-toggle-input {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--white);
+  cursor: pointer;
+}
+
+.nav-toggle-label span {
+  display: block;
+  width: 100%;
+  height: 2.5px;
+  border-radius: 2px;
+  background-color: var(--indigo);
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 24px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+.nav-link {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--indigo);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.nav-link:hover {
+  background-color: var(--lavender);
+  color: var(--purple);
+}
+
+.nav-link.active {
+  background-color: var(--lavender);
+  color: var(--purple);
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Breadcrumb
+   ========================================================================== */
+
+.breadcrumb-bar {
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 0;
+}
+
+.breadcrumb-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.breadcrumb-list a {
+  color: var(--purple);
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+.breadcrumb-list a:hover {
+  color: var(--indigo);
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  color: var(--muted);
+  opacity: 0.65;
+}
+
+.breadcrumb-current {
+  color: var(--indigo);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Cultural Hero Section (Festive Overlay & Indian Dance Background)
+   ========================================================================== */
+
+.cultural-hero {
+  position: relative;
+  min-height: 510px;
+  display: flex;
+  align-items: center;
+  padding: 86px 0;
+  background-image: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg/960px-Indian_Classical_Dance_at_Khajuraho_Dance_Festival_2026_005.jpg');
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  overflow: hidden;
+}
+
+.cultural-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    118deg,
+    rgba(29, 26, 69, 0.92) 0%,
+    rgba(41, 38, 91, 0.84) 48%,
+    rgba(118, 85, 217, 0.64) 80%,
+    rgba(255, 121, 95, 0.44) 100%
+  );
+}
+
+.cultural-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 740px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  margin-bottom: 20px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(238, 233, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--lavender);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.cultural-hero-title {
+  font-size: clamp(2.25rem, 4.8vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: var(--white);
+  margin-bottom: 18px;
+}
+
+.cultural-hero-desc {
+  font-size: clamp(1.02rem, 1.8vw, 1.18rem);
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 630px;
+  margin-bottom: 30px;
+}
+
+.cultural-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+/* ==========================================================================
+   Shared Section Layout & Headings
+   ========================================================================== */
+
+.section {
+  padding: 78px 0;
+}
+
+.section-tinted {
+  background-color: var(--white);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 42px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  padding: 6px 14px;
+  margin-bottom: 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--lavender);
+  color: var(--purple);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.eyebrow-coral {
+  background-color: rgba(255, 121, 95, 0.14);
+  color: var(--coral-dark);
+}
+
+.section-title {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--indigo);
+  margin-bottom: 10px;
+}
+
+.section-desc {
+  font-size: 1.02rem;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Section 1: Explore by Cultural Category
+   ========================================================================== */
+
+.categories-section {
+  padding-top: 68px;
+  padding-bottom: 68px;
+}
+
+.cultural-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.culture-cat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background-color: var(--white);
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), border-color var(--transition),
+    background-color var(--transition), box-shadow var(--transition);
+}
+
+.culture-cat-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--coral);
+  background-color: var(--lavender);
+  box-shadow: var(--shadow-md);
+}
+
+.culture-cat-card.active {
+  background: linear-gradient(135deg, var(--indigo) 0%, var(--purple) 70%, #8f67e8 100%);
+  border-color: transparent;
+  color: var(--white);
+  box-shadow: 0 12px 24px rgba(118, 85, 217, 0.25);
+}
+
+.culture-cat-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background-color: var(--lavender);
+  color: var(--purple);
+  flex-shrink: 0;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.culture-cat-card:hover .culture-cat-icon {
+  background-color: rgba(255, 121, 95, 0.16);
+  color: var(--coral-dark);
+}
+
+.culture-cat-card.active .culture-cat-icon {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--white);
+}
+
+.culture-cat-name {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--indigo);
+  line-height: 1.3;
+}
+
+.culture-cat-card.active .culture-cat-name {
+  color: var(--white);
+}
+
+/* ==========================================================================
+   Section 2: Upcoming Cultural Events Grid
+   ========================================================================== */
+
+.cultural-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.event-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(255, 121, 95, 0.38);
+}
+
+.event-media {
+  position: relative;
+  height: 196px;
+  background-color: var(--lavender);
+  overflow: hidden;
+}
+
+.event-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.event-card:hover .event-media img {
+  transform: scale(1.06);
+}
+
+.event-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--indigo);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgba(41, 38, 91, 0.14);
+}
+
+.hot-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--coral);
+  color: var(--white);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgba(255, 121, 95, 0.35);
+}
+
+.event-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.event-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--indigo);
+  margin-bottom: 14px;
+}
+
+.event-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 18px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.event-details-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.4;
+}
+
+.event-details-list svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--purple);
+}
+
+.event-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.event-price {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--indigo);
+}
+
+.price-free {
+  color: var(--purple);
+  background-color: var(--lavender);
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   Section 3: Featured Section (Experience the Richness of Culture)
+   ========================================================================== */
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--white);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(118, 85, 217, 0.28);
+}
+
+.feature-media {
+  position: relative;
+  height: 224px;
+  background-color: var(--lavender);
+  overflow: hidden;
+}
+
+.feature-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.feature-card:hover .feature-media img {
+  transform: scale(1.05);
+}
+
+.feature-tag {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill);
+  background-color: var(--indigo);
+  color: var(--white);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.tag-coral {
+  background-color: var(--coral);
+}
+
+.feature-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.feature-body h3 {
+  font-size: 1.24rem;
+  font-weight: 800;
+  color: var(--indigo);
+  margin-bottom: 10px;
+}
+
+.feature-body p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Section 4: Why Experience Cultural Events?
+   ========================================================================== */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.why-card {
+  min-width: 0;
+  background-color: var(--bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--coral);
+  box-shadow: var(--shadow-md);
+}
+
+.why-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 16px;
+  background-color: var(--lavender);
+  color: var(--purple);
+  margin-bottom: 18px;
+}
+
+.why-icon-coral {
+  background-color: rgba(255, 121, 95, 0.16);
+  color: var(--coral-dark);
+}
+
+.why-card h3 {
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: var(--indigo);
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  font-size: 0.93rem;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Section 5: Planning a Cultural Celebration? Banner
+   ========================================================================== */
+
+.promo-banner {
+  padding: 36px 0 84px;
+}
+
+.promo-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 48px 52px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, var(--indigo) 0%, #4b2d8f 54%, var(--purple) 82%, #9a64dd 100%);
+  color: var(--white);
+  box-shadow: var(--shadow-lg);
+}
+
+.promo-content {
+  max-width: 660px;
+}
+
+.promo-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--lavender);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.promo-title {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.promo-desc {
+  font-size: 1.02rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.promo-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.promo-note {
+  font-size: 0.83rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+.footer {
+  background-color: var(--indigo-dark);
+  color: rgba(255, 255, 255, 0.82);
+  padding: 68px 0 28px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 36px;
+  padding-bottom: 44px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-logo .brand-name {
+  color: var(--white);
+}
+
+.footer-desc {
+  margin: 16px 0 22px;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 320px;
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.social-link:hover {
+  background-color: var(--coral);
+  transform: translateY(-2px);
+}
+
+.footer-col h3,
+.footer-col h4 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 16px;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+.footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer-contact svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--coral);
+}
+
+.footer-links a,
+.footer-contact a {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--coral);
+}
+
+.footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.footer-legal {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-legal a:hover {
+  color: var(--white);
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Laptop, Tablet, Mobile)
+   ========================================================================== */
+
+@media (max-width: 1160px) {
+  .cultural-cat-grid,
+  .cultural-grid,
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-toggle-label {
+    display: flex;
+  }
+
+  .navbar-inner {
+    flex-wrap: wrap;
+    padding: 14px 0;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    gap: 16px;
+  }
+
+  .nav-toggle-input:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    gap: 6px;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 10px 14px;
+  }
+
+  .nav-auth {
+    justify-content: flex-start;
+  }
+
+  .promo-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 30px;
+  }
+
+  .promo-action {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 860px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .cultural-hero {
+    min-height: 440px;
+    padding: 64px 0;
+  }
+
+  .section {
+    padding: 58px 0;
+  }
+
+  .cultural-cat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .culture-cat-card {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .culture-cat-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .cultural-grid,
+  .why-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cultural-hero-actions .btn,
+  .promo-action .btn {
+    width: 100%;
+  }
+
+  .promo-inner {
+    padding: 28px 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .cultural-cat-grid {
+    grid-template-columns: 1fr;
+  }
+}
