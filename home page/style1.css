@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
 /* ==========================================================================
    EVENTORA — Main Homepage Stylesheet
    Pure CSS3 (Flexbox, Grid & Media Queries)
@@ -5,14 +7,22 @@
 
 :root {
   /* Exact Brand Color Palette */
-  --color-primary: #29265B;        /* Deep Indigo */
-  --color-secondary: #7655D9;      /* Vibrant Purple */
-  --color-accent: #FF795F;         /* Warm Coral */
-  --color-bg: #F8F7F4;             /* Warm Off-White */
-  --color-card: #FFFFFF;           /* White */
-  --color-text: #25243A;           /* Dark Charcoal */
-  --color-text-muted: #777789;     /* Muted Grey */
-  --color-highlight: #EEE9FF;      /* Lavender */
+  --color-primary: #29265B;
+  /* Deep Indigo */
+  --color-secondary: #7655D9;
+  /* Vibrant Purple */
+  --color-accent: #FF795F;
+  /* Warm Coral */
+  --color-bg: #F8F7F4;
+  /* Warm Off-White */
+  --color-card: #FFFFFF;
+  /* White */
+  --color-text: #25243A;
+  /* Dark Charcoal */
+  --color-text-muted: #777789;
+  /* Muted Grey */
+  --color-highlight: #EEE9FF;
+  /* Lavender */
 
   /* Supporting Tokens */
   --color-border: #E8E5F2;
@@ -47,6 +57,11 @@ body {
   line-height: 1.6;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .brand-name, .hero-title, .section-title, .event-title, .event-price, .promo-title, .stat-item strong {
+  font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -0.02em;
 }
 
 img {
@@ -782,12 +797,12 @@ select:focus-visible {
   color: var(--color-accent);
 }
 
-.fav-input:checked + .fav-heart {
+.fav-input:checked+.fav-heart {
   background-color: var(--color-accent);
   color: var(--color-card);
 }
 
-.fav-input:checked + .fav-heart svg {
+.fav-input:checked+.fav-heart svg {
   fill: var(--color-card);
 }
 
@@ -906,7 +921,7 @@ select:focus-visible {
   border-color: rgba(118, 85, 217, 0.35);
 }
 
-.filter-radio:checked + .filter-pill {
+.filter-radio:checked+.filter-pill {
   background-color: var(--color-secondary);
   color: var(--color-card);
   border-color: var(--color-secondary);
@@ -1258,19 +1273,19 @@ select:focus-visible {
     width: 100%;
   }
 
-  .nav-toggle-input:checked ~ .nav-menu {
+  .nav-toggle-input:checked~.nav-menu {
     display: flex;
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(1) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(2) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(2) {
     opacity: 0;
   }
 
-  .nav-toggle-input:checked + .nav-toggle-label span:nth-child(3) {
+  .nav-toggle-input:checked+.nav-toggle-label span:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
 }
@@ -1381,4 +1396,60 @@ select:focus-visible {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+/* Polished Event-Style Hover & Focus Enhancements */
+.btn,
+.category-card,
+.event-card,
+.event-media img,
+.filter-pill,
+.stat-item,
+.hero-search-form,
+.fav-heart,
+.footer-links a {
+  transition: all var(--transition);
+}
+
+.event-media {
+  overflow: hidden;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: #cfc6f5;
+}
+
+.event-card:hover .event-media img {
+  transform: scale(1.06);
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-secondary);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active,
+.filter-pill:active,
+.fav-heart:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.hero-search-form:focus-within {
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 4px rgba(118, 85, 217, 0.14);
+}
+
+.stat-item:hover {
+  transform: translateY(-2px);
+}
+
+.footer-links a:hover {
+  transform: translateX(3px);
 }
