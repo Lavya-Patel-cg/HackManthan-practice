@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - EVENTORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../code/code.css">
+    <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+
+    <div class="signup-page">
+
+        <div class="signup-left">
+            <h2 class="logo">EVENTORA</h2>
+
+            <div class="welcome-text">
+                <p class="tag">DISCOVER. CONNECT. EXPERIENCE.</p>
+
+                <h1>Your next experience starts here.</h1>
+
+                <p>
+                    Create your account and become part of a community
+                    that brings people and events together.
+                </p>
+            </div>
+
+            <p class="left-footer">Make every moment an experience.</p>
+        </div>
+
+        <div class="signup-right">
+
+            <div class="signup-box">
+
+                <a href="../home page/index.html" class="back-home">← Back to Home</a>
+
+                <h2>Create Account</h2>
+                <p class="subtitle">Join EVENTORA today!</p>
+
+                <form action="#" method="post">
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+
+                    <label for="confirm-email">Confirm Email</label>
+                    <input type="email" id="confirm-email" name="confirm-email"
+                        placeholder="Re-enter your email" required>
+
+                    <label for="account">Account Type</label>
+                    <select id="account" name="account" required>
+                        <option value="" disabled selected>Select account type</option>
+                        <option value="attendee">Attendee</option>
+                        <option value="organizer">Organizer</option>
+                    </select>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password"
+                        placeholder="Create a password" required minlength="8">
+
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Confirm your password" required minlength="8">
+
+                    <div class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">
+                            I agree to the Terms and Conditions
+                        </label>
+                    </div>
+
+                    <button type="submit" class="signup-btn">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="login-link">
+                    Already have an account?
+                    <a href="../login/login.html">Login</a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

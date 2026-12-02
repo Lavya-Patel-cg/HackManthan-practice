@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - EVENTORA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../code/code.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <!-- Left Section -->
+        <section class="login-left">
+
+            <a href="../home page/index.html" class="logo">
+                EVENTORA
+            </a>
+
+            <div class="welcome-text">
+                <span class="tag">DISCOVER. CONNECT. EXPERIENCE.</span>
+
+                <h1>
+                    Every event has a story.
+                    <span>Be part of it.</span>
+                </h1>
+
+                <p>
+                    Discover exciting events, meet new people
+                    and create unforgettable memories.
+                </p>
+            </div>
+
+            <div class="left-footer">
+                Your city. Your events. Your experiences.
+            </div>
+
+        </section>
+
+
+        <!-- Right Section -->
+        <section class="login-right">
+
+            <div class="login-box">
+
+                <div class="form-heading">
+                    <span>WELCOME BACK</span>
+                    <h2>Login to your account</h2>
+                    <p>Enter your details to continue.</p>
+                </div>
+
+
+                <form action="#" method="post">
+
+                    <!-- Account Type -->
+                    <div class="form-group">
+                        <label for="account">I am a</label>
+
+                        <select id="account" name="account" required>
+                            <option value="attendee">Attendee</option>
+                            <option value="organizer">Organizer</option>
+                        </select>
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input type="email" id="email" name="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <input type="password" id="password" name="password"
+                            placeholder="Enter your password"
+                            minlength="6" required>
+                    </div>
+
+
+                    <!-- Remember and Forgot -->
+                    <div class="form-options">
+
+                        <label class="remember">
+                            <input type="checkbox" name="remember">
+                            Remember me
+                        </label>
+
+                        <a href="#">Forgot password?</a>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-btn">
+                        Login
+                    </button>
+
+                </form>
+
+
+                <div class="signup-text">
+                    Don't have an account?
+                    <a href="../signup/signup.html">Create account</a>
+                </div>
+
+
+                <a href="../home page/index.html" class="back-home">
+                    ← Back to Home
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
