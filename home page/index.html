@@ -95,6 +95,36 @@
         svg {
             max-width: 100%;
         }
+
+        .event-created-toast {
+            position: fixed;
+            top: 18px;
+            right: 18px;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--color-highlight);
+            color: var(--color-primary);
+            border: 1px solid var(--color-secondary);
+            border-left: 4px solid var(--color-secondary);
+            border-radius: 12px;
+            padding: 12px 16px;
+            box-shadow: var(--shadow-lg);
+            font-size: 0.95rem;
+            font-weight: 600;
+            max-width: calc(100vw - 36px);
+        }
+
+        .event-created-toast .toast-close {
+            background: transparent;
+            border: none;
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            line-height: 1;
+            cursor: pointer;
+            padding: 2px 6px;
+        }
     </style>
 </head>
 
@@ -1111,6 +1141,40 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        (function () {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get("event_created") === "1") {
+                const eventName = params.get("event_name");
+                const toast = document.createElement("div");
+                toast.className = "event-created-toast";
+                toast.setAttribute("role", "status");
+
+                const msg = document.createElement("span");
+                msg.textContent = eventName
+                    ? `✓ Event "${eventName}" has been successfully created!`
+                    : "✓ Your event has been successfully created!";
+
+                const closeBtn = document.createElement("button");
+                closeBtn.type = "button";
+                closeBtn.className = "toast-close";
+                closeBtn.setAttribute("aria-label", "Dismiss notification");
+                closeBtn.textContent = "×";
+                closeBtn.addEventListener("click", function () {
+                    toast.remove();
+                });
+
+                toast.appendChild(msg);
+                toast.appendChild(closeBtn);
+                document.body.appendChild(toast);
+
+                if (window.history && window.history.replaceState) {
+                    window.history.replaceState({}, document.title, window.location.pathname);
+                }
+            }
+        })();
+    </script>
 
 </body>
 
